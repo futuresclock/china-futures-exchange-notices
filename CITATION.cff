@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite the archived version you use; the DOI is pending the first Zenodo release."
+title: "China futures exchange notices / 中国期货交易所公告"
+authors:
+  - family-names: Wang
+    given-names: Bruce
+url: "https://github.com/futuresclock/china-futures-exchange-notices"
+abstract: "Free, weekly snapshots of public notices, announced changes, holiday notices and the change dashboard from six Chinese futures exchanges, compiled by China Exchange Circulars from official exchange websites."
+keywords:
+  - China
+  - futures
+  - exchange notices
+  - announced changes
+  - holiday notices
+  - change dashboard
+  - SHFE
+  - INE
+  - DCE
+  - CZCE
+  - GFEX
+  - CFFEX
+license: CC-BY-4.0

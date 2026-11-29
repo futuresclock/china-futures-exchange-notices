@@ -1,0 +1,20 @@
+{
+  "title": "China futures exchange notices / 中国期货交易所公告",
+  "upload_type": "dataset",
+  "description": "<p>Free, weekly snapshots of public notices, announced changes, holiday notices and the change dashboard from SHFE, INE, DCE, CZCE, GFEX and CFFEX, compiled by <a href=\"https://chinaexchangecirculars.com/\">China Exchange Circulars</a> from the exchanges' official websites. Official exchange publications prevail.</p>",
+  "creators": [
+    {"name": "Wang, Bruce"}
+  ],
+  "keywords": [
+    "China", "futures", "exchange notices", "announced changes", "holiday notices", "change dashboard",
+    "SHFE", "INE", "DCE", "CZCE", "GFEX", "CFFEX"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://chinaexchangecirculars.com/data/",
+      "relation": "isSupplementTo"
+    }
+  ]
+}

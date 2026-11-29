@@ -1,0 +1,180 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "China Exchange Circulars open data",
+    "version": "1.0.0",
+    "description": "Read-only static JSON and feeds for notices from the six China futures exchanges (SHFE, INE, DCE, CZCE, GFEX, CFFEX): official Chinese text, English summaries, dates and source links. No authentication. Files are rebuilt several times per Beijing trading day. Values are copied from official exchange publications; the official Chinese notice prevails.",
+    "contact": {
+      "email": "data@chinaexchangecirculars.com",
+      "url": "https://chinaexchangecirculars.com/about/methodology/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://chinaexchangecirculars.com"
+    }
+  ],
+  "paths": {
+    "/data/notices.json": {
+      "get": {
+        "summary": "Recent notices with official Chinese body text",
+        "description": "Fields per record: id, url, exchange, title, published_date, body_text, official_url.",
+        "responses": {
+          "200": {
+            "description": "Recent notice window",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "format": {
+                      "type": "string"
+                    },
+                    "built_at": {
+                      "type": "string"
+                    },
+                    "window": {
+                      "type": "object"
+                    },
+                    "records": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/notice-search-en.json": {
+      "get": {
+        "summary": "Search index of all published notices in English",
+        "description": "Fields per record: id, exchange, publishedDate, topics, title, url, searchText.",
+        "responses": {
+          "200": {
+            "description": "English search index",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/notice-search-zh.json": {
+      "get": {
+        "summary": "Search index of all published notices in Chinese",
+        "responses": {
+          "200": {
+            "description": "Chinese search index",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/change-dashboard.json": {
+      "get": {
+        "summary": "Recent margin, price-limit, fee and position-limit changes by product",
+        "responses": {
+          "200": {
+            "description": "Change cards model",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/announced-changes.json": {
+      "get": {
+        "summary": "Announced parameter changes with effective dates",
+        "responses": {
+          "200": {
+            "description": "Announced changes",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/feeds/notices-en.xml": {
+      "get": {
+        "summary": "RSS feed of notices in English",
+        "responses": {
+          "200": {
+            "description": "RSS 2.0",
+            "content": {
+              "application/rss+xml": {}
+            }
+          }
+        }
+      }
+    },
+    "/feeds/notices.xml": {
+      "get": {
+        "summary": "RSS feed of notices (official Chinese titles)",
+        "responses": {
+          "200": {
+            "description": "RSS 2.0",
+            "content": {
+              "application/rss+xml": {}
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "summary": "Site guide for AI agents with links to every section and product page",
+        "responses": {
+          "200": {
+            "description": "Plain text",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    },
+    "/data/holiday-notices.json": {
+      "get": {
+        "summary": "Exchange holiday notices (closures, trading hours, holiday margin and limit changes) by exchange and year",
+        "description": "Fields per record: exchange, year, holiday, kind (schedule | holiday-risk), published_date, title_zh, title_en, url, url_zh, official_url, mo_url (Markets Open holiday calendar for that exchange and year).",
+        "responses": {
+          "200": {
+            "description": "Holiday notice mapping",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
