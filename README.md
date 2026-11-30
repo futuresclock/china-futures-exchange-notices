@@ -1,7 +1,7 @@
 # China futures exchange notices / 中国期货交易所公告
 
 Free weekly snapshots of public notices from China's six futures exchanges, compiled by [China Exchange Circulars](https://chinaexchangecirculars.com/) from the official exchange websites.
-The Zenodo DOI will be added after the first archived release.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24667582.svg)](https://doi.org/10.5281/zenodo.24667582)
 
 ## English
 
@@ -74,12 +74,11 @@ Attribute Bruce Wang and CEC, retain source/license links and indicate changes.
 This license grants no additional rights to third-party exchange publications.
 
 > Wang, Bruce. China futures exchange notices / 中国期货交易所公告.
-> Version [RELEASE_TAG]. China Exchange Circulars. [PUBLICATION_YEAR].
-> DOI: [ZENODO_VERSION_DOI_PENDING]. CC BY 4.0.
+> China Exchange Circulars. Zenodo. https://doi.org/10.5281/zenodo.24667582. CC BY 4.0.
 
-The DOI is a placeholder, not an assigned identifier. After archiving, use the
-version DOI for the exact snapshot cited; a concept DOI identifies the version
-collection. See [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json).
+`10.5281/zenodo.24667582` is the concept DOI and always resolves to the latest weekly version.
+Each weekly release also gets its own version DOI on Zenodo; cite that one
+for an exact snapshot. See [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json).
 
 ## 中文
 
@@ -120,9 +119,9 @@ JSON 保留原字段拼写、交易所大小写、相对链接、空值及嵌套
 `vYYYY.MM.DD` 标签并创建 GitHub Release。相同输入不会重写文件。
 CEC 自身更新可更频繁，本仓库仅为周度快照。
 Zenodo 须先开启仓库集成，再创建 Release 才能自动归档。
-Zenodo DOI 将在首个归档版本发布后补上。
+Zenodo DOI：[10.5281/zenodo.24667582](https://doi.org/10.5281/zenodo.24667582)
 
 汇编及仓库内容采用 [CC BY 4.0](LICENSE)，请署名 Bruce Wang 与 CEC，保留来源、
 许可证链接并注明修改；该许可不为第三方交易所材料另行授予权利。
-引用格式见上方模板及 [CITATION.cff](CITATION.cff)。首次归档后替换版本、年份和
-`[ZENODO_VERSION_DOI_PENDING]`，具体快照引用对应版本 DOI，版本集合使用概念 DOI。
+引用格式见上方模板及 [CITATION.cff](CITATION.cff)。`10.5281/zenodo.24667582` 是概念 DOI，始终指向最新周版；
+每个周版在 Zenodo 上另有版本 DOI，引用具体快照时请用版本 DOI。
