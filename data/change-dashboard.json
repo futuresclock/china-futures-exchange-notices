@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T09:02:33.463Z",
+  "builtAt": "2026-11-30T00:03:56.953Z",
   "changes": [
     {
       "effective": {
@@ -1765,141 +1765,6 @@
       "title": "SHFE training for futures firms' ferrous analysts at 柳州钢铁股份有限公司 centre, 25-26 Nov 2026",
       "topic": "compliance",
       "topicLabel": "Compliance"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Training sessions: 19 November 2026, 15:00-17:00, and 25 November 2026, 15:00-17:00."
-      },
-      "evidenceQuotes": [
-        "我所定于2026年11月19日（周四）、11月25日（周三）举办铂、钯品种系列视频培训",
-        "欢迎各会员单位及市场投资者积极参加",
-        "铂、钯期货及期权合约规则介绍"
-      ],
-      "exchange": "GFEX",
-      "id": "gfex-a8632d0ed3937e7fcc51:notice",
-      "limitations": "This is a training announcement only. It does not change any contract rules, margins, fees or limits. The mobile viewing QR code is not reproduced. Speakers' views are not exchange rules.",
-      "metrics": [],
-      "noticeId": "gfex-a8632d0ed3937e7fcc51",
-      "noticeUrl": "/notices/gfex-a8632d0ed3937e7fcc51/",
-      "officialUrl": "http://www.gfex.com.cn/gfex/tzts/202611/e971e103bcb648c0a05cc9f579e1c0bd.shtml",
-      "productKeys": [
-        "GFEX:PD"
-      ],
-      "publishedDate": "2026-11-16",
-      "qualification": null,
-      "reading": {
-        "brief": "GFEX will hold 2 online training sessions on platinum and palladium futures and options, covering contract rules, trading mechanisms and industry drivers.",
-        "time": "19 Nov 2026 and 25 Nov 2026, 15:00-17:00",
-        "timeLabel": "Timing",
-        "title": "Platinum and palladium video training sessions"
-      },
-      "scope": "GFEX members and market investors interested in GFEX platinum and palladium futures and options.",
-      "summary": "GFEX announced 2 video training sessions on its platinum and palladium products, to be held on 19 November 2026 (Thursday) and 25 November 2026 (Wednesday). Both run from 15:00 to 17:00. Topics include platinum and palladium futures and options contract rules, trading mechanisms, industry-chain structure and price drivers, and physical-futures trading practice. Members and market investors are invited to attend online.",
-      "title": "GFEX platinum and palladium video training sessions on 19 and 25 November 2026",
-      "topic": "contract-listing",
-      "topicLabel": "Contract listing"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "From the date of the announcement, 16 November 2026."
-      },
-      "evidenceQuotes": [
-        "同意取消舟山济海石油沥青期货贸易商厂库资格",
-        "自公告之日起，舟山济海不再开展我所石油沥青期货贸易商厂库的各项业务"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-076f6b95805caa2c9779:notice",
-      "limitations": "The notice does not give a reason for the application, name specific contracts, or describe arrangements for any outstanding warrants or pending deliveries.",
-      "metrics": [],
-      "noticeId": "shfe-076f6b95805caa2c9779",
-      "noticeUrl": "/notices/shfe-076f6b95805caa2c9779/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261116_834088.html",
-      "productKeys": [
-        "SHFE:BU"
-      ],
-      "publishedDate": "2026-11-16",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE approved 舟山济海能源有限公司's own request to give up its bitumen futures trader factory-warehouse status, ending all related delivery business.",
-        "time": "From the announcement date, 16 November 2026",
-        "timeLabel": "Effective",
-        "title": "Bitumen trader factory-warehouse status cancelled for 舟山济海"
-      },
-      "scope": "舟山济海能源有限公司 and its SHFE bitumen (石油沥青) futures trader factory-warehouse business.",
-      "summary": "SHFE approved the application by 舟山济海能源有限公司 (舟山济海) to cancel its trader factory-warehouse (贸易商厂库) status for bitumen futures. From the date of the announcement, 16 November 2026, 舟山济海 no longer conducts any SHFE bitumen futures trader factory-warehouse business. The exchange cited its delivery warehouse management rules and asked relevant parties to ensure normal, orderly delivery.",
-      "title": "SHFE cancels 舟山济海能源有限公司 bitumen futures trader factory-warehouse status from 16 Nov 2026",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "12-month suspension of opening trades, starting the day after receipt of the disciplinary decision letter. No calendar start date is stated."
-      },
-      "evidenceQuotes": [
-        "在我所黄金、锡期权合约上通过相互交易方式转移资金",
-        "给予张永池通报批评处分",
-        "自收到违规处理决定书次日起暂停开仓交易12个月"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-096eb40e1707a9d1791f:notice",
-      "limitations": "The notice does not name the other account holders or the futures companies involved. It does not state the amounts transferred or the exact start date of the suspension. It does not say whether closing trades are restricted.",
-      "metrics": [],
-      "noticeId": "shfe-096eb40e1707a9d1791f",
-      "noticeUrl": "/notices/shfe-096eb40e1707a9d1791f/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261116_834084.html",
-      "productKeys": [],
-      "publishedDate": "2026-11-16",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE publicly criticised 张永池 and suspended his opening trades for 12 months. He had moved funds through mutual trades in gold and tin options in May 2026.",
-        "time": "12 months from the day after receipt of the decision letter",
-        "timeLabel": "Effective",
-        "title": "Client banned from opening trades over options fund transfers"
-      },
-      "scope": "Individual client 张永池, born 1992, registered in Guangzhou, Guangdong. The case concerns SHFE gold and tin options contracts. Relevant futures companies are told to strengthen client compliance education and online trading monitoring.",
-      "summary": "On 16 November 2026, SHFE issued disciplinary decision 〔2026〕259号 against 张永池. In May 2026 he operated his own and other people's futures accounts to transfer funds through mutual trades in SHFE gold and tin options contracts. SHFE issued a public criticism and ordered correction, suspending his opening trades for 12 months from the day after he receives the decision letter. The penalty is recorded in the securities and futures market integrity database.",
-      "title": "SHFE penalises 张永池: 12-month opening ban over gold and tin options fund transfers",
-      "topic": "compliance",
-      "topicLabel": "Compliance"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "See the official notice for timing."
-      },
-      "evidenceQuotes": [
-        "同意浙江东方嘉信贸易成为我所石油沥青期货贸易商厂库",
-        "核定库容2.3万吨，启用2.3万吨",
-        "各提货点核定库容、启用库容及日发货量如下表"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-53de05231e40e705ba1c:notice",
-      "limitations": "The retained notice text does not include the table giving each pickup point's approved capacity, activated capacity and daily shipment volume. The notice states no start date for delivery at this warehouse, and this summary does not establish one.",
-      "metrics": [],
-      "noticeId": "shfe-53de05231e40e705ba1c",
-      "noticeUrl": "/notices/shfe-53de05231e40e705ba1c/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202611/t20261116_834087.html",
-      "productKeys": [
-        "SHFE:BU"
-      ],
-      "publishedDate": "2026-11-16",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE approved 浙江东方嘉信贸易发展有限公司 as a petroleum bitumen futures trader factory warehouse, with 23,000 tonnes of approved and activated capacity.",
-        "title": "New bitumen trader factory warehouse approved with 23,000 t capacity"
-      },
-      "scope": "Petroleum bitumen futures delivery at SHFE, specifically the trader factory warehouse operated by 浙江东方嘉信贸易发展有限公司.",
-      "summary": "SHFE announced in notice 〔2026〕261号, dated 16 November 2026, that it approved 浙江东方嘉信贸易发展有限公司 as a trader factory warehouse for petroleum bitumen futures delivery. The approved storage capacity is 23,000 tonnes, and 23,000 tonnes of it is activated. The notice says the approved capacity, activated capacity and daily shipment volume of each pickup point are set out in a table.",
-      "title": "SHFE approves 浙江东方嘉信贸易发展有限公司 as bitumen trader factory warehouse, 23,000 t capacity",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
     }
   ],
   "format": "cec-change-dashboard/v1",
@@ -1909,7 +1774,7 @@
     "shfe-48fee3b8c99714f7edef:notice"
   ],
   "window": {
-    "from": "2026-11-16",
-    "through": "2026-11-29"
+    "from": "2026-11-17",
+    "through": "2026-11-30"
   }
 }
