@@ -15,6 +15,74 @@
     }
   ],
   "paths": {
+    "/data/parameter-changes.json": {
+      "get": {
+        "summary": "Full observed parameter-change history since 2026-10-12",
+        "description": "Daily observed changes, archived weekly in the DOI dataset; not a current snapshot or complete legal rule history. Stable IDs derive from exchange, contract, field and trade_date. Source URLs come from the supplied current source list, not historical receipts. Notice URLs require exact announced-change matches. Ratios use 0.1 for 10%; fees use decimal_ratio or CNY_per_lot, with basis_transition/unknown when appropriate; position rules use see_detail for mixed lots/percent. Object values have null old/new, readable summaries and typed dot-path leaves in detail.",
+        "responses": {
+          "200": {
+            "description": "Observed parameter changes (CEC compilation: CC BY 4.0)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["format", "builtAt", "coverage", "license", "changes"],
+                  "properties": {
+                    "format": {"const": "cec-parameter-changes/v1"},
+                    "builtAt": {"type": "string", "format": "date-time"},
+                    "license": {"type": "string", "const": "https://creativecommons.org/licenses/by/4.0/"},
+                    "coverage": {
+                      "type": "object",
+                      "required": ["from", "through", "exchanges"],
+                      "properties": {
+                        "from": {"type": ["string", "null"], "format": "date"},
+                        "through": {"type": ["string", "null"], "format": "date"},
+                        "exchanges": {"type": "array", "items": {"type": "string", "enum": ["SHFE", "INE", "DCE", "CZCE", "GFEX", "CFFEX"]}}
+                      }
+                    },
+                    "changes": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": ["id", "trade_date", "previous_date", "exchange", "product", "contract", "field", "unit", "old", "new", "old_value", "new_value", "detail", "fee_basis", "old_fee_basis", "new_fee_basis", "source_url", "notice_url"],
+                        "properties": {
+                          "id": {"type": "string", "pattern": "^pc-[a-f0-9]{64}$"},
+                          "trade_date": {"type": "string", "format": "date"},
+                          "previous_date": {"type": "string", "format": "date"},
+                          "exchange": {"type": "string"},
+                          "product": {"type": "string"},
+                          "contract": {"type": "string"},
+                          "field": {"type": "string", "enum": ["position_limit", "margin_spec", "margin_hedge", "price_limit_up", "price_limit_down", "fee_open", "fee_close", "fee_close_today", "fee_basis", "margin_spec_long", "margin_spec_short", "trade_limit"]},
+                          "unit": {"type": "string"},
+                          "old": {"type": ["number", "string", "null"]},
+                          "new": {"type": ["number", "string", "null"]},
+                          "old_value": {"type": "string"},
+                          "new_value": {"type": "string"},
+                          "detail": {"type": ["object", "null"], "description": "old/new objects of typed dot-path leaves; no collection metadata"},
+                          "fee_basis": {"type": ["string", "null"]},
+                          "old_fee_basis": {"type": ["string", "null"]},
+                          "new_fee_basis": {"type": ["string", "null"]},
+                          "source_url": {"type": "string"},
+                          "notice_url": {"type": "string"}
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/parameter-changes.csv": {
+      "get": {
+        "summary": "Full observed parameter history as CSV",
+        "description": "Fixed columns: id, trade_date, previous_date, exchange, product, contract, field, unit, old, new, old_value, new_value, detail, fee_basis, old_fee_basis, new_fee_basis, source_url, notice_url. Nested detail is JSON; null cells are empty.",
+        "responses": {"200": {"description": "UTF-8 CSV", "content": {"text/csv": {"schema": {"type": "string"}}}}}
+      }
+    },
     "/data/notices.json": {
       "get": {
         "summary": "Recent notices with official Chinese body text",

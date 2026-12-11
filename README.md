@@ -11,7 +11,9 @@ the six exchanges' official websites, updated weekly.
 See [CEC public data](https://chinaexchangecirculars.com/data/) and
 [notices](https://chinaexchangecirculars.com/notices/).
 Official exchange publications prevail; preserve their source links and dates.
-Parameter data can be viewed on the [CEC website](https://chinaexchangecirculars.com/parameters/); exports are a CEC Pro benefit.
+Observed parameter-change history is public following the 2026-12-11 sales sunset.
+See the [history page](https://chinaexchangecirculars.com/data/parameter-changes/).
+Current whole parameter snapshots are excluded from this dataset.
 
 ### Files and public endpoints
 
@@ -19,7 +21,7 @@ Each row below has both `data/<name>.json` and `data/<name>.csv`.
 The JSON retains the complete public response, including metadata and nested
 fields. CSV contains only the indicated record array; it does not repeat the
 top-level metadata. [openapi.json](openapi.json) is the supplied public CEC
-OpenAPI 3.1 contract, captured on 2026-11-29.
+OpenAPI 3.1 contract, captured on 2026-11-29 and extended for parameter history on 2026-12-11.
 
 | Name | Public endpoint | CSV records | Initial count |
 | --- | --- | --- | ---: |
@@ -27,8 +29,9 @@ OpenAPI 3.1 contract, captured on 2026-11-29.
 | announced-changes | [/data/announced-changes.json](https://chinaexchangecirculars.com/data/announced-changes.json) | `changes` | 1 |
 | holiday-notices | [/data/holiday-notices.json](https://chinaexchangecirculars.com/data/holiday-notices.json) | `records` | 93 |
 | change-dashboard | [/data/change-dashboard.json](https://chinaexchangecirculars.com/data/change-dashboard.json) | `changes` | 57 |
+| parameter-changes | [/data/parameter-changes.json](https://chinaexchangecirculars.com/data/parameter-changes.json), [/data/parameter-changes.csv](https://chinaexchangecirculars.com/data/parameter-changes.csv) | `changes` | generated at update |
 
-Initial snapshots are from 2026-11-29. These are source-defined windows, not
+The first four initial snapshots are from 2026-11-29. These are source-defined windows, not
 complete exchange histories; observation dates can precede the snapshot date.
 The announced-changes feed explicitly covers only single-contract DCE
 trading-margin clauses and is not comprehensive. The dashboard JSON also
@@ -63,6 +66,33 @@ those distinctions matter. Additional record fields are retained automatically.
 
 ### Updates, license and citation
 
+`parameter-changes.json` / `.csv` contain the full observed event history since
+**2026-10-12**, refreshed with the site's existing daily builds and archived here
+weekly. This is not a complete legal rule-change history; `trade_date` is the
+observation trading date, not an inferred effective date. New observations and
+rule/scope updates can appear without a numerical change. Null is not zero.
+Its JSON metadata is `format: cec-parameter-changes/v1`, `builtAt`, `coverage`
+(`from`, `through`, `exchanges`), `license` and `changes`.
+
+The fixed CSV order is:
+
+`id trade_date previous_date exchange product contract field unit old new old_value new_value detail fee_basis old_fee_basis new_fee_basis source_url notice_url`
+
+| History fields | Meaning |
+| --- | --- |
+| `id` | `pc-` + SHA-256 of the JSON tuple [uppercase exchange, uppercase contract, field, trade_date]; stable when values or input order change. |
+| `trade_date`, `previous_date` | Observation trading date and prior observation date. |
+| `exchange`, `product`, `contract`, `field` | Exchange, product/contract code and changed parameter (position limits, margins, price limits, fees/basis or trading limits). |
+| `unit` | `decimal_ratio` (0.1 = 10%), `CNY_per_lot`, `lots`, `fee_basis`, `basis_transition`, `unknown`, or `see_detail` for position rules with mixed lots/percent. |
+| `old`, `new` | Numeric scalar or null; fee_basis changes use strings. Objects use null here. |
+| `old_value`, `new_value`, `detail` | Readable object summaries and typed flattened object leaves in `detail.old` / `detail.new` (dot paths), including rule scope/units; internal collection metadata is omitted. CSV encodes detail as JSON. |
+| `fee_basis`, `old_fee_basis`, `new_fee_basis` | Fee basis (`ratio` / `per_lot`) and each side's basis; non-fee rows use null. A basis change must not be read as a same-unit numerical comparison. |
+| `source_url` | Official URL taken verbatim from the supplied current source list; dated links are not historical receipts. |
+| `notice_url` | CEC notice link only for an unambiguous exact announced-change match on exchange, product, contract, field, unit, date and both values; otherwise empty. |
+
+Rows sort by descending trade_date then ID. Unlike the other feeds, the history
+CSV has strictly fixed columns; unknown fields require an explicit schema update.
+
 The included workflow is configured for Mondays at 03:17 UTC. It creates a
 commit, `vYYYY.MM.DD` tag and GitHub Release only if data files change. Identical
 inputs do not rewrite files. The repository snapshot is weekly even when CEC
@@ -87,13 +117,13 @@ for an exact snapshot. See [CITATION.cff](CITATION.cff) and [.zenodo.json](.zeno
 经 [CEC 中国期货交易所公告](https://chinaexchangecirculars.com/) 整理，每周更新。
 可查看 [CEC 公开数据](https://chinaexchangecirculars.com/data/)和
 [公告](https://chinaexchangecirculars.com/notices/)。以交易所官方公告为准，复用时保留来源链接和日期。
-参数数据在 [CEC 网站](https://chinaexchangecirculars.com/parameters/)上查看，导出属于 CEC Pro。
+2026-12-11 停售后，[参数变更历史](https://chinaexchangecirculars.com/zh/data/parameter-changes/)公开；本数据集仍不含整张当前参数快照。
 
 ### 文件与字段
 
-上表四类数据分别为公告（notices）、已宣布的变化（announced-changes）、
-节假日公告（holiday-notices）、变化看板（change-dashboard），均提供同名 JSON 和 CSV。
-初始副本日期为 2026-11-29，记录数依次为 75、1、93、57。
+上表五类数据分别为公告（notices）、已宣布的变化（announced-changes）、
+节假日公告（holiday-notices）、变化看板（change-dashboard）、参数变更历史（parameter-changes），均提供同名 JSON 和 CSV。
+前四类初始副本日期为 2026-11-29，记录数依次为 75、1、93、57。
 JSON 保留公开响应的全部字段、嵌套结构和元数据；CSV 只导出上表指定的记录数组。
 变化看板 JSON 保留 `latestIds`，CSV 仅含变化卡片。
 这些是来源定义的时间窗口，并非全部历史；数据观察日期可能早于副本日期。
@@ -114,6 +144,22 @@ JSON 保留原字段拼写、交易所大小写、相对链接、空值及嵌套
 嵌套值写为 JSON 文本，空值或缺失值为空单元格，需要区分时使用 JSON。
 
 ### 更新、许可与引用
+
+`parameter-changes.json` / `.csv` 自 **2026-10-12** 起保留全量逐次观测历史，
+网站随现有日常构建更新，数据集每周归档。观测交易日不是推断的规则生效日，
+也不代表全部规则变化；规则范围更新、新合约首次出现也可能形成记录。空值不等于零。
+JSON 顶层含格式、构建时间、起止日和交易所 coverage、许可及 changes 数组。
+固定 CSV 列顺序见上；`id` 由交易所、合约、字段、trade_date 的 JSON 元组作 SHA-256，
+前缀 pc-。`trade_date/previous_date` 为本次/前次观测日期；exchange/product/contract/field
+为交易所、品种、合约、参数字段。`old/new` 保留数字或空值（fee_basis 为字符串）；
+对象改用 `old_value/new_value` 可读摘要及 `detail.old/new` 点路径展开，数值仍为数字，
+同时保留限仓规则范围和单位，不含内部采集元数据。CSV 中 detail 为 JSON 文本。
+unit 的 decimal_ratio 表示 0.1=10%，CNY_per_lot 为元/手，lots 为手；限仓见详情中的
+lots/percent，手续费基准变化标 basis_transition，未知基准不猜。
+fee_basis 及 old_fee_basis/new_fee_basis 分别说明费用基准及前后基准；非费用行为空。
+source_url 原样取自当前提供的官方来源表，带日期链接不表示该历史的原始凭证；
+notice_url 仅在交易所、品种、合约、字段、单位、日期及前后数值均严格匹配公开预告时填写，
+否则留空。按交易日倒序、ID 升序排列。历史 CSV 不自动增加未定义列。
 
 所附 workflow 配置为每周一 UTC 03:17 更新；仅数据文件变化时提交、打
 `vYYYY.MM.DD` 标签并创建 GitHub Release。相同输入不会重写文件。
