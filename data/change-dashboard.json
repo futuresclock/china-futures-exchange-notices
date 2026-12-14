@@ -1,6 +1,107 @@
 {
-  "builtAt": "2026-12-11T14:38:17.532Z",
+  "builtAt": "2026-12-14T13:47:49.158Z",
   "changes": [
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "From the date of the announcement, 14 December 2026."
+      },
+      "evidenceQuotes": [
+        "同意赤峰金通铜业有限公司生产的“金通煜晟”牌阴极铜变更产品标识",
+        "自公告之日起，上述产品可用于我中心阴极铜期货合约的履约交割",
+        "使用原产品标识的产品不得生成标准仓单，原已生成的标准仓单可继续使用直至注销"
+      ],
+      "exchange": "INE",
+      "id": "ine-2c9539b7c24781eb041d:notice",
+      "limitations": "The notice text does not describe the original or new product marks, which appear in the official notice only under the headings for each. This summary does not reproduce them or the underlying registration requirements.",
+      "metrics": [],
+      "noticeId": "ine-2c9539b7c24781eb041d",
+      "noticeUrl": "/notices/ine-2c9539b7c24781eb041d/",
+      "officialUrl": "https://www.ine.cn/publicnotice/notice/202612/t20261214_834454.html",
+      "productKeys": [
+        "INE:BC"
+      ],
+      "publishedDate": "2026-12-14",
+      "qualification": null,
+      "reading": {
+        "brief": "INE approved a new product mark for 金通煜晟 cathode copper for delivery. Original-mark product cannot generate new warrants, but existing warrants remain usable until cancelled.",
+        "time": "From the announcement date, 14 December 2026",
+        "timeLabel": "Effective",
+        "title": "Product-mark change for 金通煜晟 cathode copper approved"
+      },
+      "scope": "\"金通煜晟\" brand cathode copper produced by 赤峰金通铜业有限公司, for delivery against INE cathode copper futures contracts.",
+      "summary": "INE approved 赤峰金通铜业有限公司's application to change the product mark of its \"金通煜晟\" brand cathode copper. From the notice date, 14 December 2026, the product may be used for delivery against INE cathode copper futures contracts. Product bearing the original mark may not generate new standard warrants, but warrants already generated may continue to be used until cancelled.",
+      "title": "INE approves product-mark change for 金通煜晟 cathode copper, effective 14 Dec 2026",
+      "topic": "delivery",
+      "topicLabel": "Delivery"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "From the date of the announcement, 14 December 2026."
+      },
+      "evidenceQuotes": [
+        "同意山东招金金银精炼有限公司的注册企业名称变更为山东招金金银精炼股份有限公司",
+        "“招金”牌金锭和银锭其他注册信息不变",
+        "原已生成的标准仓单可继续使用直至注销"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-0dd73acbf9be407fa025:notice",
+      "limitations": "The notice does not give a verified English company name or list the specific registration details that remain unchanged. This summary does not establish which contracts or warehouses hold existing receipts.",
+      "metrics": [],
+      "noticeId": "shfe-0dd73acbf9be407fa025",
+      "noticeUrl": "/notices/shfe-0dd73acbf9be407fa025/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261214_834456.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-14",
+      "qualification": null,
+      "reading": {
+        "brief": "SHFE approved the new registered name 山东招金金银精炼股份有限公司. Products under the old name can no longer generate warehouse receipts, but existing receipts stay usable until cancelled.",
+        "time": "From the announcement date, 14 December 2026",
+        "timeLabel": "Effective",
+        "title": "招金 gold and silver ingot registrant name changed"
+      },
+      "scope": "招金-brand gold ingots and silver ingots registered for SHFE delivery, and standard warehouse receipts for products bearing the former name 山东招金金银精炼有限公司.",
+      "summary": "SHFE approved changing the registered enterprise name of 山东招金金银精炼有限公司 to 山东招金金银精炼股份有限公司 under its precious metals registration rules. Other registration information for 招金-brand gold ingots and silver ingots is unchanged. From the announcement date, 14 December 2026, products bearing the old company name may not generate standard warehouse receipts. Receipts already generated may continue to be used until cancelled.",
+      "title": "SHFE: 招金 gold and silver ingot registrant renamed 山东招金金银精炼股份有限公司 from 14 Dec 2026",
+      "topic": "delivery",
+      "topicLabel": "Delivery"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "From the announcement date, 14 December 2026."
+      },
+      "evidenceQuotes": [
+        "同意云南铝业股份有限公司等注册企业生产的注册品牌产品调整产品标识和外形尺寸",
+        "同意遵义铝业股份有限公司取消单块20公斤规格“黔星”牌铝锭注册品牌资格",
+        "原已生成的标准仓单可继续使用直至注销"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-6647ec93439b3f329544:notice",
+      "limitations": "The full list of affected enterprises, brands, products and the specific marking and dimension changes appears only in the attachment, which this summary does not reproduce. The notice does not name the specific futures contracts affected.",
+      "metrics": [],
+      "noticeId": "shfe-6647ec93439b3f329544",
+      "noticeUrl": "/notices/shfe-6647ec93439b3f329544/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261214_834455.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-14",
+      "qualification": null,
+      "reading": {
+        "brief": "SHFE approved marking and size changes for registered brands of 云南铝业股份有限公司 and others, and cancelled the 20 kg 黔星 aluminium ingot brand. Existing warrants stay valid until cancelled.",
+        "time": "From the announcement date, 14 December 2026",
+        "timeLabel": "Effective",
+        "title": "Brand marking changes approved, 20kg 黔星 ingot delisted"
+      },
+      "scope": "Registered-brand products of 云南铝业股份有限公司 and other registered enterprises listed in the attachment, and 遵义铝业股份有限公司's 20 kg 黔星 aluminium ingot, for delivery under the relevant SHFE futures contracts.",
+      "summary": "SHFE approved changes to product markings and dimensions for registered-brand products of 云南铝业股份有限公司 and other registered enterprises, effective from the announcement date of 14 December 2026. These products may be used for delivery under the relevant SHFE futures contracts. Products with the old markings and dimensions may not generate new standard warrants, but existing warrants remain usable until cancelled. SHFE also cancelled the registered-brand status of 遵义铝业股份有限公司's 20 kg-per-ingot 黔星 aluminium ingot on the same terms.",
+      "title": "SHFE approves registered-brand marking and size changes; 20kg 黔星 aluminium ingot delisted from 14 Dec 2026",
+      "topic": "delivery",
+      "topicLabel": "Delivery"
+    },
     {
       "effective": {
         "date": null,
@@ -109,6 +210,106 @@
       "title": "CFFEX lists treasury futures TS2709, TF2709, T2709, TL2709 on 14 Dec 2026 with benchmark prices",
       "topic": "contract-listing",
       "topicLabel": "Contract listing"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "From the listing date of methanol futures contract 2712. The notice does not state a calendar date."
+      },
+      "evidenceQuotes": [
+        "本次修订部分适用于甲醇期货2712及后续合约",
+        "自甲醇期货2712合约挂牌之日起实施",
+        "已经郑州商品交易所第九届理事会第九次会议审议通过"
+      ],
+      "exchange": "CZCE",
+      "id": "czce-1f2ea214abfb5561f622:notice",
+      "limitations": "The notice body does not describe which rule provisions were changed. Those details appear only in Attachment 1 (amendment and comparison table) and Attachment 2 (clean revised text), which this summary does not reproduce. The listing date of contract 2712 is not stated.",
+      "metrics": [],
+      "noticeId": "czce-1f2ea214abfb5561f622",
+      "noticeUrl": "/notices/czce-1f2ea214abfb5561f622/",
+      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/6e99613196314c449640827ba619694f.htm",
+      "productKeys": [
+        "CZCE:MA"
+      ],
+      "publishedDate": "2026-12-11",
+      "qualification": null,
+      "reading": {
+        "brief": "CZCE published amended methanol futures business rules. The revised provisions apply to contract 2712 and later contracts, with the changes detailed in the attachments.",
+        "time": "From the listing date of methanol contract 2712",
+        "timeLabel": "Effective",
+        "title": "Methanol futures rules amended for 2712 onward"
+      },
+      "scope": "CZCE methanol futures contract 2712 and subsequent contracts.",
+      "summary": "CZCE published an amendment to its methanol futures business rules (郑州商品交易所甲醇期货业务细则). The amendment was approved at the 9th meeting of the exchange's 9th Council and reported to the CSRC. The revised provisions apply to methanol futures contract 2712 and subsequent contracts and take effect from the day the 2712 contract is listed. The specific rule changes are set out in the attached amendment, comparison table and clean revised text.",
+      "title": "CZCE amends methanol futures business rules for 2712 and later contracts, effective on 2712 listing",
+      "topic": "rules-amendments",
+      "topicLabel": "Rules amendments"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Comment deadline: on or before 18 December 2026 (inclusive), by email. No effective date is stated."
+      },
+      "evidenceQuotes": [
+        "支持期货公司从事期货做市交易和衍生品对冲交易业务",
+        "现向市场公开征求意见",
+        "于2026年12月18日之前（含该日）反馈至郑州商品交易所"
+      ],
+      "exchange": "CZCE",
+      "id": "czce-30782e951003a61b0379:notice",
+      "limitations": "The specific amended clauses are set out only in the attached revision explanation and comparison tables (drafts for comment), which this summary does not reproduce. The changes are proposals, not current rules, and no effective date is given.",
+      "metrics": [],
+      "noticeId": "czce-30782e951003a61b0379",
+      "noticeUrl": "/notices/czce-30782e951003a61b0379/",
+      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/a712a7b2a9694fbf8d07160ab2674f4d.htm",
+      "productKeys": [],
+      "publishedDate": "2026-12-11",
+      "qualification": null,
+      "reading": {
+        "brief": "CZCE proposes amending 4 rules on trading, settlement, risk control and options to support futures companies' market-making and derivatives hedging business. This is a proposal only.",
+        "time": "By email on or before 18 December 2026, inclusive",
+        "timeLabel": "Comments",
+        "title": "Draft rule changes for futures firms' market-making and hedging"
+      },
+      "scope": "Proposed amendments to four CZCE rules: its Futures Trading, Futures Settlement, Futures Trading Risk Control and Options Trading management measures. The changes relate to futures companies conducting futures market-making and derivatives hedging business.",
+      "summary": "On 2026-12-11, CZCE published for public comment proposed amendments to four rules: its Futures Trading, Futures Settlement, Futures Trading Risk Control and Options Trading management measures. The changes are intended to support futures companies conducting futures market-making and derivatives hedging business, in line with the Measures for the Supervision and Administration of Futures Companies. Comments are due by email on or before 18 December 2026. This is a proposal, not an effective date.",
+      "title": "CZCE consults on rule changes for futures firms' market-making and derivatives hedging; comments by 18 Dec 2026",
+      "topic": "consultations",
+      "topicLabel": "Consultations"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Repealed from the publication date of the notice, 11 December 2026."
+      },
+      "evidenceQuotes": [
+        "《郑州商品交易所场外期权业务指引》自本公告发布之日起予以废止",
+        "郑州商品交易所 2026年12月11日"
+      ],
+      "exchange": "CZCE",
+      "id": "czce-4fc4d5773d266bbaf0a5:notice",
+      "limitations": "The notice gives no reason for the repeal and names no replacement rules or transitional arrangements. This summary does not establish how existing OTC option business is treated after the repeal.",
+      "metrics": [],
+      "noticeId": "czce-4fc4d5773d266bbaf0a5",
+      "noticeUrl": "/notices/czce-4fc4d5773d266bbaf0a5/",
+      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/52a358cd22de44acafc0966f12dfd60f.htm",
+      "productKeys": [],
+      "publishedDate": "2026-12-11",
+      "qualification": null,
+      "reading": {
+        "brief": "CZCE has repealed its OTC Options Business Guidelines from the notice's publication date, with no replacement rules stated.",
+        "time": "From the publication date, 11 December 2026",
+        "timeLabel": "Effective",
+        "title": "CZCE repeals OTC Options Business Guidelines"
+      },
+      "scope": "The CZCE OTC Options Business Guidelines (《郑州商品交易所场外期权业务指引》) and participants in business under those guidelines.",
+      "summary": "CZCE announced in notice [2026] No. 196 that the 《郑州商品交易所场外期权业务指引》 (CZCE OTC Options Business Guidelines) is repealed with effect from the date the notice was published, 11 December 2026. The notice does not state any reason, replacement rules or transitional arrangements.",
+      "title": "CZCE repeals its OTC Options Business Guidelines, effective 11 Dec 2026",
+      "topic": "rules-amendments",
+      "topicLabel": "Rules amendments"
     },
     {
       "effective": {
@@ -1273,52 +1474,16 @@
       "title": "SHFE corrugated containerboard futures & options full-market drills on 5 and 12 Dec 2026",
       "topic": "contract-listing",
       "topicLabel": "Contract listing"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "From the date of the announcement, 30 November 2026."
-      },
-      "evidenceQuotes": [
-        "自公告之日起，取消陕西西瑞粮食储备库有限公司菜籽油交割仓库资格",
-        "增设陕西农发油脂集团有限公司为指定菜籽油交割仓库",
-        "最低日发货速度：提货点5为1000吨/天，其它提货点为3500吨/天"
-      ],
-      "exchange": "CZCE",
-      "id": "czce-31443340ccee32a7e6a6:notice",
-      "limitations": "The notice does not give reasons for the changes or say how existing warrants or pending deliveries at the delisted facilities are handled. Contact details and full addresses are not reproduced here.",
-      "metrics": [],
-      "noticeId": "czce-31443340ccee32a7e6a6",
-      "noticeUrl": "/notices/czce-31443340ccee32a7e6a6/",
-      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/11/d2fbf84ab0674938b2f4c00faf933f5b.htm",
-      "productKeys": [
-        "CZCE:OI",
-        "CZCE:RM"
-      ],
-      "publishedDate": "2026-11-30",
-      "qualification": null,
-      "reading": {
-        "brief": "CZCE delists 1 rapeseed oil warehouse and 1 rapeseed meal factory warehouse. It adds replacements, including a meal factory warehouse with 5 pick-up points.",
-        "time": "From the announcement date, 30 November 2026",
-        "timeLabel": "Effective",
-        "title": "Rapeseed oil and meal delivery facilities replaced"
-      },
-      "scope": "CZCE rapeseed oil and rapeseed meal physical delivery, specifically the 4 named delivery facilities.",
-      "summary": "CZCE announced that, from the notice date of 30 November 2026, it cancels the rapeseed oil delivery warehouse status of 陕西西瑞粮食储备库有限公司 and the rapeseed meal delivery factory-warehouse status of 厦门国贸农产品有限公司. It adds 陕西农发油脂集团有限公司 as a designated rapeseed oil delivery warehouse (code 0633, premium 200 yuan/tonne). It also adds 厦门国贸集团股份有限公司 as a designated rapeseed meal delivery factory warehouse (code 1765) with 5 pick-up points. Points 1-4 carry 0 yuan/tonne and point 5 in Tianjin a 20 yuan/tonne premium. Minimum daily dispatch is 1000 tonnes/day for point 5 and 3500 tonnes/day for the other points.",
-      "title": "CZCE replaces rapeseed oil and rapeseed meal delivery facilities from 30 Nov 2026",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
     }
   ],
   "format": "cec-change-dashboard/v1",
   "latestIds": [
     "gfex-9c0400f82365b2607a22:notice",
-    "cffex-876961c240b2ce3e2f27:notice",
-    "cffex-99e089810c007a96d0f0:notice"
+    "ine-2c9539b7c24781eb041d:notice",
+    "cffex-876961c240b2ce3e2f27:notice"
   ],
   "window": {
-    "from": "2026-11-28",
-    "through": "2026-12-11"
+    "from": "2026-12-01",
+    "through": "2026-12-14"
   }
 }
