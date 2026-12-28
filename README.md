@@ -1,6 +1,6 @@
 # China futures exchange notices / 中国期货交易所公告
 
-Free weekly snapshots of public notices from China's six futures exchanges, compiled by [China Exchange Circulars](https://chinaexchangecirculars.com/) from the official exchange websites.
+Free weekly snapshots of public notices from China's six futures exchanges, compiled by [China Exchange Circulars](https://chinaexchangecirculars.com/) from the official exchange websites. It also records every change we observe in margins, price limits, trading fees and position limits, contract by contract, since 12 October 2026.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24667582.svg)](https://doi.org/10.5281/zenodo.24667582)
 
 ## English
@@ -115,6 +115,7 @@ for an exact snapshot. See [CITATION.cff](CITATION.cff) and [.zenodo.json](.zeno
 本数据集免费提供上期所（SHFE）、上海国际能源交易中心（INE）、大商所（DCE）、
 郑商所（CZCE）、广期所（GFEX）和中金所（CFFEX）的公开公告数据，来自六所官网，
 经 [CEC 中国期货交易所公告](https://chinaexchangecirculars.com/) 整理，每周更新。
+另收录 2026-10-12 以来逐合约的保证金、涨跌停板、手续费和持仓限额变更，每条有日期、旧值和新值。
 可查看 [CEC 公开数据](https://chinaexchangecirculars.com/data/)和
 [公告](https://chinaexchangecirculars.com/notices/)。以交易所官方公告为准，复用时保留来源链接和日期。
 2026-12-11 停售后，[参数变更历史](https://chinaexchangecirculars.com/zh/data/parameter-changes/)公开；本数据集仍不含整张当前参数快照。
