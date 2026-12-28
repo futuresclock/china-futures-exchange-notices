@@ -1,8 +1,89 @@
 {
-  "count": 100,
+  "attribution": "Bruce Wang and CEC (chinaexchangecirculars.com), CC BY 4.0",
+  "count": 106,
   "format": "cec-holiday-notices/v1",
-  "generated_at": "2026-12-21T10:06:02.314Z",
+  "generated_at": "2026-12-28T10:52:29.650Z",
+  "license": "CC-BY-4.0",
+  "license_scope": "CEC notice compilation only. Exchange notice text and source materials remain with their publishers.",
   "records": [
+    {
+      "exchange": "czce",
+      "holiday": "New Year's Day",
+      "kind": "holiday-risk",
+      "mo_url": "https://marketsopen.today/czce/holidays/2027",
+      "official_url": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/c3e9f7cbc0804a01adb24a4d6a645601.htm",
+      "published_date": "2026-12-28",
+      "title_en": "CZCE 2027 New Year holiday risk reminder to members: market closed 1-3 January 2027",
+      "title_zh": "关于2027年元旦休市期间风险提示的函",
+      "url": "https://chinaexchangecirculars.com/notices/czce-4406e5e51e1981fb4d2d/",
+      "url_zh": "https://chinaexchangecirculars.com/zh/notices/czce-4406e5e51e1981fb4d2d/",
+      "year": 2027
+    },
+    {
+      "exchange": "dce",
+      "holiday": "New Year's Day",
+      "kind": "holiday-risk",
+      "mo_url": "https://marketsopen.today/dce/holidays/2027",
+      "official_url": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625635.html",
+      "published_date": "2026-12-28",
+      "title_en": "DCE keeps futures margins and price limits unchanged for 2027 New Year's Day holiday closure",
+      "title_zh": "关于加强2027年元旦节休市期间风险管理的通知",
+      "url": "https://chinaexchangecirculars.com/notices/dce-df89c02ef244edd5e9f5/",
+      "url_zh": "https://chinaexchangecirculars.com/zh/notices/dce-df89c02ef244edd5e9f5/",
+      "year": 2027
+    },
+    {
+      "exchange": "gfex",
+      "holiday": "New Year's Day",
+      "kind": "holiday-risk",
+      "mo_url": "https://marketsopen.today/gfex/holidays/2027",
+      "official_url": "http://www.gfex.com.cn/gfex/tzts/202612/36db5ad2a2fb42a5b41bf5e87c34dca0.shtml",
+      "published_date": "2026-12-28",
+      "title_en": "GFEX keeps futures margins and price limits unchanged over 2027 New Year's Day holiday closure",
+      "title_zh": "关于加强2027年元旦节休市期间风险管理的通知",
+      "url": "https://chinaexchangecirculars.com/notices/gfex-0c618e773bfa7bf43d94/",
+      "url_zh": "https://chinaexchangecirculars.com/zh/notices/gfex-0c618e773bfa7bf43d94/",
+      "year": 2027
+    },
+    {
+      "exchange": "ine",
+      "holiday": "New Year's Day",
+      "kind": "schedule",
+      "mo_url": "https://marketsopen.today/ine/holidays/2027",
+      "official_url": "https://www.ine.cn/publicnotice/notice/202612/t20261228_834673.html",
+      "published_date": "2026-12-28",
+      "title_en": "INE New Year 2027 holiday: closed 1-3 Jan 2027, no night session on 31 Dec 2026",
+      "title_zh": "关于2027年元旦期间有关工作安排的通知",
+      "url": "https://chinaexchangecirculars.com/notices/ine-5266cbe085141ed89368/",
+      "url_zh": "https://chinaexchangecirculars.com/zh/notices/ine-5266cbe085141ed89368/",
+      "year": 2027
+    },
+    {
+      "exchange": "shfe",
+      "holiday": "New Year's Day",
+      "kind": "schedule",
+      "mo_url": "https://marketsopen.today/shfe/holidays/2027",
+      "official_url": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261228_834672.html",
+      "published_date": "2026-12-28",
+      "title_en": "SHFE 2027 New Year holiday: no night session 31 Dec 2026, closed 1-3 Jan, trading resumes 4 Jan 2027",
+      "title_zh": "关于2027年元旦期间有关工作安排的通知",
+      "url": "https://chinaexchangecirculars.com/notices/shfe-86b253b87b90efe71606/",
+      "url_zh": "https://chinaexchangecirculars.com/zh/notices/shfe-86b253b87b90efe71606/",
+      "year": 2027
+    },
+    {
+      "exchange": "dce",
+      "holiday": "New Year's Day",
+      "kind": "schedule",
+      "mo_url": "https://marketsopen.today/dce/holidays/2027",
+      "official_url": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625545.html",
+      "published_date": "2026-12-25",
+      "title_en": "DCE 2027 New Year holiday: closed 1-3 Jan, no night session 31 Dec 2026, reopens 4 Jan 2027",
+      "title_zh": "关于2027年元旦期间交易时间安排的通知",
+      "url": "https://chinaexchangecirculars.com/notices/dce-7f977cedf3d4aa130b3c/",
+      "url_zh": "https://chinaexchangecirculars.com/zh/notices/dce-7f977cedf3d4aa130b3c/",
+      "year": 2027
+    },
     {
       "exchange": "cffex",
       "holiday": "Annual holiday schedule",
@@ -1303,5 +1384,7 @@
       "url_zh": "https://chinaexchangecirculars.com/zh/notices/gfex-549deeec9722a8d4e2d9/",
       "year": 2025
     }
-  ]
+  ],
+  "source": "https://chinaexchangecirculars.com",
+  "terms": "https://chinaexchangecirculars.com/data/#use-our-data"
 }

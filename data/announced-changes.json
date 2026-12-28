@@ -1,5 +1,6 @@
 {
-  "as_of_date": "2026-12-21",
+  "as_of_date": "2026-12-28",
+  "attribution": "Bruce Wang and CEC (chinaexchangecirculars.com), CC BY 4.0",
   "changes": [
     {
       "announced": 0.1,
@@ -8,7 +9,7 @@
       "effective_date": "2026-10-27",
       "exchange": "DCE",
       "field": "margin_spec",
-      "latest_parameter_date": "2026-12-18",
+      "latest_parameter_date": "2026-12-28",
       "latest_parameter_value": 0.1,
       "notice_url": "/notices/dce-19717b712609ff8e0bdf/",
       "official_url": "http://www.dce.com.cn/dce/content/2026/ywggytz/19624259.html",
@@ -21,5 +22,9 @@
     }
   ],
   "format": "cec-announced-changes/v1",
-  "scope": "Explicit single-contract DCE trading-margin clauses only; not comprehensive coverage."
+  "license": "CC-BY-4.0",
+  "license_scope": "CEC notice compilation only. Exchange notice text and source materials remain with their publishers.",
+  "scope": "Explicit single-contract DCE trading-margin clauses only; not comprehensive coverage.",
+  "source": "https://chinaexchangecirculars.com",
+  "terms": "https://chinaexchangecirculars.com/data/#use-our-data"
 }

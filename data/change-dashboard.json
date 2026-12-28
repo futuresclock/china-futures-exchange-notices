@@ -1,6 +1,1073 @@
 {
-  "builtAt": "2026-12-21T10:06:02.314Z",
+  "builtAt": "2026-12-28T10:52:29.650Z",
   "changes": [
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Holiday market closure: 1 January to 3 January 2027."
+      },
+      "evidenceQuotes": [
+        "元旦休市期间（2027年1月1日至1月3日）",
+        "影响商品价格走势的不确定性因素较多",
+        "请各会员单位做好投资者风险提示工作"
+      ],
+      "exchange": "CZCE",
+      "id": "czce-4406e5e51e1981fb4d2d:notice",
+      "limitations": "The notice is a general risk reminder. It does not specify the uncertain factors, name any contracts, set out margin or price-limit arrangements, or state the trading schedule before or after the closure.",
+      "metrics": [],
+      "noticeId": "czce-4406e5e51e1981fb4d2d",
+      "noticeUrl": "/notices/czce-4406e5e51e1981fb4d2d/",
+      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/c3e9f7cbc0804a01adb24a4d6a645601.htm",
+      "productKeys": [],
+      "publishedDate": "2026-12-28",
+      "qualification": null,
+      "reading": {
+        "brief": "CZCE asked member firms to remind investors of risks over the New Year closure, citing many uncertain factors affecting commodity prices. No specific contracts are named.",
+        "time": "Market closure: 1 January to 3 January 2027",
+        "timeLabel": "Timing",
+        "title": "Members asked to warn investors of holiday risks"
+      },
+      "scope": "All CZCE member firms, in respect of risk reminders to their investors; no specific products or contracts are named.",
+      "summary": "CZCE asked its member firms to carry out investor risk-reminder work for the New Year market closure from 1 January to 3 January 2027. The letter, dated 28 December 2026, says there are many uncertain factors affecting commodity prices during the closure and calls for stronger risk awareness and risk prevention. It does not state any change to margins, price limits or trading limits.",
+      "title": "CZCE 2027 New Year holiday risk reminder to members: market closed 1-3 January 2027",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "During the 2027 New Year's Day holiday market closure; the notice does not state specific calendar dates."
+      },
+      "evidenceQuotes": [
+        "2027年元旦节休市期间，我所各品种期货合约涨跌停板幅度和交易保证金水平保持不变",
+        "请各会员单位做好对客户的风险提示工作，加强市场风险防范"
+      ],
+      "exchange": "DCE",
+      "id": "dce-df89c02ef244edd5e9f5:notice",
+      "limitations": "The notice does not state the actual margin or price limit values, the holiday closure dates, or any arrangements for options. This summary does not establish the levels applying to any individual contract.",
+      "metrics": [],
+      "noticeId": "dce-df89c02ef244edd5e9f5",
+      "noticeUrl": "/notices/dce-df89c02ef244edd5e9f5/",
+      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625635.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-28",
+      "qualification": null,
+      "reading": {
+        "brief": "Price limits and trading margin levels for futures contracts on all DCE products stay unchanged during the 2027 New Year's Day closure; members must alert clients to risks.",
+        "time": "During the 2027 New Year's Day holiday market closure",
+        "timeLabel": "Timing",
+        "title": "New Year holiday margins and price limits unchanged"
+      },
+      "scope": "Futures contracts on all DCE products; the risk-management request is addressed to DCE member firms.",
+      "summary": "DCE announced that price limits and trading margin levels for futures contracts on all its products will remain unchanged during the 2027 New Year's Day holiday market closure. Member firms are asked to alert clients to risks and strengthen market risk prevention to keep the market running smoothly.",
+      "title": "DCE keeps futures margins and price limits unchanged for 2027 New Year's Day holiday closure",
+      "topic": "margin-price-limits",
+      "topicLabel": "Margin and price limits"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Applies during the 2027 New Year's Day holiday market closure; the notice, dated 28 December 2026, does not state specific closure dates."
+      },
+      "evidenceQuotes": [
+        "2027年元旦节休市期间，我所各品种期货合约涨跌停板幅度和交易保证金标准保持不变",
+        "请各会员单位做好对客户的风险提示工作"
+      ],
+      "exchange": "GFEX",
+      "id": "gfex-0c618e773bfa7bf43d94:notice",
+      "limitations": "The notice does not state the actual margin or price limit values, the holiday closure dates or the trading resumption date. It refers only to futures contracts and does not mention options.",
+      "metrics": [],
+      "noticeId": "gfex-0c618e773bfa7bf43d94",
+      "noticeUrl": "/notices/gfex-0c618e773bfa7bf43d94/",
+      "officialUrl": "http://www.gfex.com.cn/gfex/tzts/202612/36db5ad2a2fb42a5b41bf5e87c34dca0.shtml",
+      "productKeys": [],
+      "publishedDate": "2026-12-28",
+      "qualification": null,
+      "reading": {
+        "brief": "Price limits and trading margin standards for futures contracts on all GFEX products stay unchanged during the 2027 New Year's Day closure. Members are asked to warn clients of risks.",
+        "time": "During the 2027 New Year's Day holiday market closure",
+        "timeLabel": "Timing",
+        "title": "Futures margins and price limits unchanged over New Year"
+      },
+      "scope": "Futures contracts on all GFEX products; the risk-warning request is addressed to GFEX member firms.",
+      "summary": "GFEX announced that price limits and trading margin standards for futures contracts on all its products remain unchanged during the 2027 New Year's Day holiday market closure. Member firms are asked to give clients risk warnings and strengthen market risk prevention to keep the market running smoothly.",
+      "title": "GFEX keeps futures margins and price limits unchanged over 2027 New Year's Day holiday closure",
+      "topic": "margin-price-limits",
+      "topicLabel": "Margin and price limits"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "January 2027 (the notice states the month only, with no specific start day)."
+      },
+      "evidenceQuotes": [
+        "2027年1月，广州期货交易所在工业硅、碳酸锂、多晶硅、铂、钯等5个期货品种开展做市",
+        "工业硅 SI2703、SI2704、SI2705 SI2703、SI2704",
+        "铂 PT2704 PT2704 钯 PD2704 PD2704"
+      ],
+      "exchange": "GFEX",
+      "id": "gfex-4880d6beb01b1595afb8:notice",
+      "limitations": "The notice lists contracts only. It does not name the market makers, define \"key contracts\", or state quoting obligations, incentives or any changes from earlier arrangements. It does not cover options.",
+      "metrics": [],
+      "noticeId": "gfex-4880d6beb01b1595afb8",
+      "noticeUrl": "/notices/gfex-4880d6beb01b1595afb8/",
+      "officialUrl": "http://www.gfex.com.cn/gfex/tzts/202612/d51184610bd649479817ccd24761711b.shtml",
+      "productKeys": [
+        "GFEX:LC",
+        "GFEX:PD",
+        "GFEX:PS",
+        "GFEX:PT",
+        "GFEX:SI"
+      ],
+      "publishedDate": "2026-12-28",
+      "qualification": null,
+      "reading": {
+        "brief": "Market making covers the 2703, 2704 and 2705 contracts for SI, LC and PS, plus PT2704 and PD2704. Key contracts are 2703 and 2704 for SI, LC and PS, plus PT2704 and PD2704.",
+        "time": "January 2027",
+        "timeLabel": "Timing",
+        "title": "January 2027 market-making contracts for 5 futures products"
+      },
+      "scope": "Market making in GFEX industrial silicon (SI), lithium carbonate (LC), polysilicon (PS), platinum (PT) and palladium (PD) futures.",
+      "summary": "GFEX will conduct market making in 5 futures products in January 2027: industrial silicon, lithium carbonate, polysilicon, platinum and palladium. Market-making contracts are SI2703, SI2704 and SI2705; LC2703, LC2704 and LC2705; PS2703, PS2704 and PS2705; PT2704; and PD2704. The key contracts are SI2703 and SI2704; LC2703 and LC2704; PS2703 and PS2704; PT2704; and PD2704.",
+      "title": "GFEX January 2027 futures market-making and key contracts: SI, LC, PS, PT, PD",
+      "topic": "market-makers",
+      "topicLabel": "Market makers"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "No night session on 31 December 2026; closed 1 January 2027 to 3 January 2027; call auction 08:55-09:00 on 4 January 2027, with night trading resuming that evening."
+      },
+      "evidenceQuotes": [
+        "2026年12月31日（星期四）晚上不进行夜盘交易",
+        "2027年1月1日（星期五）至2027年1月3日（星期日）休市",
+        "08:55-09:00所有期货、期权合约进行集合竞价，当晚恢复夜盘交易"
+      ],
+      "exchange": "INE",
+      "id": "ine-5266cbe085141ed89368:notice",
+      "limitations": "The notice covers only the New Year 2027 holiday schedule. It does not state any margin, price limit or position limit changes, and it refers to a separate 2027 market closure announcement (公告〔2026〕147号) whose contents are not reproduced here.",
+      "metrics": [],
+      "noticeId": "ine-5266cbe085141ed89368",
+      "noticeUrl": "/notices/ine-5266cbe085141ed89368/",
+      "officialUrl": "https://www.ine.cn/publicnotice/notice/202612/t20261228_834673.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-28",
+      "qualification": null,
+      "reading": {
+        "brief": "INE closes 1-3 January 2027, with no night session on 31 December 2026. All futures and options hold a call auction at 08:55-09:00 on 4 January, and night trading resumes that evening.",
+        "time": "No night session 31 Dec 2026; closed 1-3 Jan 2027; trading resumes 4 Jan 2027",
+        "timeLabel": "Timing",
+        "title": "New Year 2027 closure and night session schedule"
+      },
+      "scope": "All INE futures and options contracts, and the relevant entities addressed by the notice.",
+      "summary": "INE will be closed from Friday, 1 January 2027 to Sunday, 3 January 2027, and there will be no night session on the evening of Thursday, 31 December 2026. On Monday, 4 January 2027, all futures and options contracts will hold a call auction at 08:55-09:00, and night trading resumes that evening. INE asks relevant entities to manage risk and ensure a stable market and smooth delivery.",
+      "title": "INE New Year 2027 holiday: closed 1-3 Jan 2027, no night session on 31 Dec 2026",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Decision dated 28 December 2026. The 5-month opening suspension runs from the day after 张志坚 receives the decision; fines are due within 5 trading days of the decision taking effect."
+      },
+      "evidenceQuotes": [
+        "在镍、天然橡胶等多个合约上存在相互交易转移资金的行为",
+        "给予张志坚自收到违规处理决定书次日起暂停开仓交易5个月的处分",
+        "处李湘罚款3万元，处淳信宏观进取罚款1.5万元"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-195a4fbfd1639eda05fd:notice",
+      "limitations": "The notice does not list the specific contract months, trade volumes or amounts transferred, and does not name the futures companies. It does not state the calendar dates on which the suspension starts or the fines fall due. This is not a market-wide restriction.",
+      "metrics": [],
+      "noticeId": "shfe-195a4fbfd1639eda05fd",
+      "noticeUrl": "/notices/shfe-195a4fbfd1639eda05fd/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261228_834661.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-28",
+      "qualification": null,
+      "reading": {
+        "brief": "张志坚 is barred from opening positions for 5 months; 李湘 is fined 30,000 yuan and the fund 15,000 yuan over trades in nickel, natural rubber and other contracts.",
+        "time": "Suspension runs from the day after the decision is received; fines due within 5 trading days of effect",
+        "timeLabel": "Timing",
+        "title": "Trader, fund and manager penalized over fund-transfer trades"
+      },
+      "scope": "Only the named parties: 张志坚, 李湘 and 淳信资本宏观进取私募证券投资基金 (a fund of 北京淳信资本管理有限公司). The notice also asks the relevant futures companies to strengthen client compliance education and online trading monitoring.",
+      "summary": "SHFE Decision [2026] No. 312 sanctions 张志坚, fund manager 李湘 and the private fund 淳信资本宏观进取私募证券投资基金 for mutual trading that transferred funds between the 张志坚 account and the fund's account in multiple contracts, including nickel and natural rubber, from 28 August 2025 to 25 December 2025. All three received a circulated criticism. 张志坚 is suspended from opening positions for 5 months, while 李湘 is fined 30,000 yuan and the fund 15,000 yuan.",
+      "title": "SHFE penalizes 张志坚, 李湘 and a private fund for fund-transfer trades in nickel, natural rubber",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "The 12-month suspension on opening positions starts the day after receipt of the decision; the fine is due within 5 trading days of the decision taking effect. The notice is dated 28 December 2026."
+      },
+      "evidenceQuotes": [
+        "曹宏操作曹宏账户与他人账户在上期所铸造铝合金、铝、氧化铝、黄金、铜、纸浆、不锈钢等合约实施相互交易行为",
+        "给予曹宏自收到违规处理决定书次日起暂停开仓交易12个月的处分",
+        "处曹宏罚款7万元"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-7374a15589b045eadbd8:notice",
+      "limitations": "The notice does not name the other account holders or futures companies, or give contract months, trade volumes or any profit figure. It does not state the date the decision was received, so the calendar dates of the suspension are not established. The product list ends with \"等\" (\"and others\") and may not be exhaustive.",
+      "metrics": [],
+      "noticeId": "shfe-7374a15589b045eadbd8",
+      "noticeUrl": "/notices/shfe-7374a15589b045eadbd8/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261228_834660.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-28",
+      "qualification": null,
+      "reading": {
+        "brief": "Cao Hong (曹宏) was publicly censured and fined 70,000 yuan for reciprocal trading between his own and others' accounts in metals, pulp and other contracts.",
+        "time": "Suspension starts the day after receipt of the decision; fine due within 5 trading days of it taking effect",
+        "timeLabel": "Timing",
+        "title": "Trader banned from opening positions for 12 months"
+      },
+      "scope": "The sanctions apply to one individual, Cao Hong (曹宏). The notice also tells the relevant futures companies to strengthen client compliance education and the monitoring and management of online trading.",
+      "summary": "In decision No. 311 of 2026, dated 28 December 2026, SHFE publicly censured Cao Hong (曹宏), suspended him from opening positions for 12 months and fined him 70,000 yuan. SHFE found that between 7 March 2024 and 8 January 2026 he operated his own account and other persons' accounts to trade with each other in contracts including cast aluminium alloy, aluminium, alumina, gold, copper, pulp and stainless steel. The suspension runs from the day after he receives the decision.",
+      "title": "SHFE sanctions Cao Hong (曹宏) for reciprocal trading: 12-month opening ban, 70,000 yuan fine",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "No night session on 31 December 2026; closed 1 January to 3 January 2027; call auction 08:55-09:00 on 4 January 2027, with night trading resuming that evening."
+      },
+      "evidenceQuotes": [
+        "2026年12月31日（星期四）晚上不进行夜盘交易",
+        "2027年1月1日（星期五）至2027年1月3日（星期日）休市",
+        "08:55-09:00所有期货、期权合约进行集合竞价，当晚恢复夜盘交易"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-86b253b87b90efe71606:notice",
+      "limitations": "The notice text does not state any changes to margins, price limits or position limits for the holiday. It refers to a separate 2027 market closure announcement (上期所公告〔2026〕302号), whose contents are not covered here.",
+      "metrics": [],
+      "noticeId": "shfe-86b253b87b90efe71606",
+      "noticeUrl": "/notices/shfe-86b253b87b90efe71606/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261228_834672.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-28",
+      "qualification": null,
+      "reading": {
+        "brief": "No night session on 31 December 2026 and market closed 1-3 January 2027. All futures and options hold a call auction at 08:55-09:00 on 4 January, with night trading back that evening.",
+        "time": "No night session 31 Dec 2026; closed 1-3 Jan 2027; call auction 08:55-09:00 and night session on 4 Jan 2027",
+        "timeLabel": "Timing",
+        "title": "New Year 2027 closure and night session schedule"
+      },
+      "scope": "All SHFE futures and options contracts for the 4 January 2027 call auction; the notice is addressed to all relevant entities.",
+      "summary": "SHFE will hold no night session on the evening of Thursday, 31 December 2026, and will be closed from Friday, 1 January to Sunday, 3 January 2027. On Monday, 4 January 2027, all futures and options contracts will hold a call auction from 08:55 to 09:00, and night trading resumes that evening. SHFE asks relevant entities to take risk precautions to keep the market stable and delivery smooth.",
+      "title": "SHFE 2027 New Year holiday: no night session 31 Dec 2026, closed 1-3 Jan, trading resumes 4 Jan 2027",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "date",
+        "text": "Effective from 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "《中国金融期货交易所结算细则》（修订版）已报告中国证监会，现予以发布",
+        "以上规则自2026年12月29日起实施",
+        "《中国金融期货交易所结算细则》修订对照表"
+      ],
+      "exchange": "CFFEX",
+      "id": "cffex-2f2674a3b7d7d72c175d:notice",
+      "limitations": "The notice text does not describe the specific amendments. These are set out only in the attached revised rules and comparison table, which this summary does not reproduce.",
+      "metrics": [],
+      "noticeId": "cffex-2f2674a3b7d7d72c175d",
+      "noticeUrl": "/notices/cffex-2f2674a3b7d7d72c175d/",
+      "officialUrl": "http://www.cffex.com.cn/cn/jystz/20261225/48990.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "CFFEX published revised Settlement Rules, reported to the CSRC. Details of the changes are in the attached rules and comparison table.",
+        "time": "From 29 December 2026",
+        "timeLabel": "Effective",
+        "title": "Revised CFFEX Settlement Rules published"
+      },
+      "scope": "CFFEX settlement rules (中国金融期货交易所结算细则), as applied to CFFEX participants.",
+      "summary": "On 25 December 2026, CFFEX published the revised 中国金融期货交易所结算细则 (Settlement Rules) under notice 中金所发〔2026〕63号. The notice states that the revised rules have been reported to the CSRC and take effect from 29 December 2026. The revised rules and a comparison table of the amendments are attached to the notice.",
+      "title": "CFFEX issues revised Settlement Rules (结算细则), effective 29 December 2026",
+      "topic": "rules-amendments",
+      "topicLabel": "Rules amendments"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "settlement",
+        "text": "Fee standard: from 29 December 2026. Treasury bond discount ratio: from settlement on 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "自2026年12月29日起，有价证券业务手续费标准调整为0",
+        "自2026年12月29日结算时起，国债作为保证金业务的折扣比率调整为90%"
+      ],
+      "exchange": "CFFEX",
+      "id": "cffex-f749c2013d7eee83cad9:notice",
+      "limitations": "The notice does not state the previous fee standard or the previous discount ratio. It does not give discount ratios for securities other than treasury bonds. It does not change trading margin rates or price limits.",
+      "metrics": [],
+      "noticeId": "cffex-f749c2013d7eee83cad9",
+      "noticeUrl": "/notices/cffex-f749c2013d7eee83cad9/",
+      "officialUrl": "http://www.cffex.com.cn/cn/jystz/20261225/48991.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "CFFEX sets the securities-as-margin business fee to 0 and adjusts the discount ratio for treasury bonds used as margin to 90%.",
+        "time": "Fee from 29 Dec 2026; discount ratio from settlement on 29 Dec 2026",
+        "timeLabel": "Effective",
+        "title": "Securities-as-margin fee set to 0, bond discount 90%"
+      },
+      "scope": "CFFEX members and the securities-as-margin business, including treasury bonds used as margin.",
+      "summary": "CFFEX notice 中金所发〔2026〕64号 to all members sets two changes to its securities-as-margin business. From 29 December 2026, the fee standard for the securities business is adjusted to 0. From settlement on 29 December 2026, the discount ratio for treasury bonds used as margin is adjusted to 90%. Members are asked to keep strengthening their management of this business and to guide clients to participate in a compliant, orderly way based on their actual trading.",
+      "title": "CFFEX sets securities-as-margin fee to 0, treasury bond discount ratio to 90% from 29 Dec 2026",
+      "topic": "margin-price-limits",
+      "topicLabel": "Margin and price limits"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "date",
+        "text": "Effective from 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "自2026年12月29日起实施",
+        "已经郑州商品交易所第九届理事会第十次会议审议通过，并已报告中国证监会",
+        "《郑州商品交易所期货结算管理办法》修订案及修订条款对照表"
+      ],
+      "exchange": "CZCE",
+      "id": "czce-2ee8af73be2db68b27eb:notice",
+      "limitations": "The notice text does not describe the content of the amendments. The revised clauses are in the attachments only and are not summarized here.",
+      "metrics": [],
+      "noticeId": "czce-2ee8af73be2db68b27eb",
+      "noticeUrl": "/notices/czce-2ee8af73be2db68b27eb/",
+      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/f4fd1a9666d14f428ce39906c7fb9909.htm",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "CZCE published an amendment to its Futures Settlement Management Measures. The revised clauses are set out in the attached comparison table and clean version.",
+        "time": "From 29 December 2026",
+        "timeLabel": "Effective",
+        "title": "Amended futures settlement management measures published"
+      },
+      "scope": "CZCE futures settlement management rules, as set out in the 《郑州商品交易所期货结算管理办法》.",
+      "summary": "CZCE published an amendment to the 《郑州商品交易所期货结算管理办法》 (Futures Settlement Management Measures), effective 29 December 2026. The amendment was approved at the tenth meeting of the ninth CZCE council and has been reported to the CSRC. The specific revised provisions appear in two attachments: the amendment with a comparison table of revised clauses, and a clean revised version.",
+      "title": "CZCE publishes amended Futures Settlement Management Measures, effective 29 December 2026",
+      "topic": "rules-amendments",
+      "topicLabel": "Rules amendments"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "settlement",
+        "text": "Fee change: from 29 December 2026. Treasury bond discount rate: from settlement on 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "标准仓单和国债作为保证金业务的手续费标准调整为0",
+        "自2026年12月29日结算时起，国债作为保证金业务的折扣比率调整为90%",
+        "标准仓单作为保证金业务的折扣比率维持80%不变"
+      ],
+      "exchange": "CZCE",
+      "id": "czce-e1aba87de6236674057b:notice",
+      "limitations": "The notice does not state the previous fee level or the previous treasury bond discount rate. It also does not set out other conditions for using securities as margin.",
+      "metrics": [],
+      "noticeId": "czce-e1aba87de6236674057b",
+      "noticeUrl": "/notices/czce-e1aba87de6236674057b/",
+      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/84a05546858848d18d153dc629601192.htm",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "Using warehouse receipts and treasury bonds as margin becomes fee-free. The treasury bond discount rate is set at 90%, and warehouse receipts stay at 80%.",
+        "time": "Fees from 29 Dec 2026; T-bond discount rate from settlement on 29 Dec 2026",
+        "timeLabel": "Effective",
+        "title": "Zero fees and 90% T-bond discount rate for margin"
+      },
+      "scope": "CZCE members and their clients using standard warehouse receipts or treasury bonds as margin.",
+      "summary": "CZCE announced that from 29 December 2026, the fee for using standard warehouse receipts and treasury bonds as margin is adjusted to 0. From settlement on 29 December 2026, the discount rate for treasury bonds used as margin is adjusted to 90%, while the discount rate for standard warehouse receipts used as margin stays at 80%. Members are asked to keep strengthening their management of this business and to guide clients to participate in a compliant, orderly way.",
+      "title": "CZCE: zero fee for warehouse receipts, T-bonds as margin; T-bond discount rate 90% from 29 Dec 2026",
+      "topic": "margin-price-limits",
+      "topicLabel": "Margin and price limits"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "date",
+        "text": "Effective from 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "《大连商品交易所结算管理办法》的修改",
+        "大连商品交易所第五届理事会第十三次会议审议通过",
+        "自2026年12月29日起施行"
+      ],
+      "exchange": "DCE",
+      "id": "dce-6baffd4fe31194a76976:notice",
+      "limitations": "The retained notice text does not describe which provisions were changed or how. This summary does not reproduce the amended rules and does not establish their content.",
+      "metrics": [],
+      "noticeId": "dce-6baffd4fe31194a76976",
+      "noticeUrl": "/notices/dce-6baffd4fe31194a76976/",
+      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625591.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "DCE amended its Settlement Management Rules after approval by its 5th Board at its 13th meeting. The notice does not describe the specific changes.",
+        "time": "From 29 December 2026",
+        "timeLabel": "Effective",
+        "title": "DCE amends its Settlement Management Rules"
+      },
+      "scope": "The DCE Settlement Management Rules (《大连商品交易所结算管理办法》).",
+      "summary": "DCE announced amendments to the 《大连商品交易所结算管理办法》 (Dalian Commodity Exchange Settlement Management Rules). The amendments were approved at the 13th meeting of the exchange's 5th Board of Directors (理事会) and take effect from 29 December 2026. The notice text does not describe the content of the changes.",
+      "title": "DCE amends Settlement Management Rules (结算管理办法), effective 29 December 2026",
+      "topic": "rules-amendments",
+      "topicLabel": "Rules amendments"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Closed 1 January to 3 January 2027. No night session on the evening of 31 December 2026. Reopens 4 January 2027, with a call auction from 08:55 to 09:00 for all contracts. Night session resumes on the evening of 4 January 2027."
+      },
+      "evidenceQuotes": [
+        "1月1日（周五）至1月3日（周日）休市，1月4日（周一）起照常开市",
+        "2026年12月31日（周四）晚上不进行夜盘交易",
+        "1月4日（周一）所有合约集合竞价时间为08:55-09:00"
+      ],
+      "exchange": "DCE",
+      "id": "dce-7f977cedf3d4aa130b3c:notice",
+      "limitations": "The notice is based on DCE's separate notice on 2027 holiday closures (大商所发〔2026〕464号), which this summary does not reproduce. It does not address margin, price-limit or other holiday-related adjustments.",
+      "metrics": [],
+      "noticeId": "dce-7f977cedf3d4aa130b3c",
+      "noticeUrl": "/notices/dce-7f977cedf3d4aa130b3c/",
+      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625545.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "DCE closes 1-3 January 2027 and skips the 31 December night session. Trading reopens 4 January with an 08:55-09:00 call auction, and the night session resumes that evening.",
+        "time": "Closed 1-3 Jan 2027; no night session 31 Dec 2026; reopens 4 Jan 2027",
+        "timeLabel": "Timing",
+        "title": "New Year 2027 holiday closure and night-session schedule"
+      },
+      "scope": "All DCE contracts and member units. Members are asked to remind their clients of the trading-time arrangements.",
+      "summary": "DCE announced its trading schedule for the 2027 New Year holiday. The market will be closed from Friday 1 January to Sunday 3 January 2027 and will reopen as normal on Monday 4 January 2027. There will be no night-session trading on the evening of Thursday 31 December 2026. On 4 January, the call auction for all contracts runs from 08:55 to 09:00, and night-session trading resumes that evening.",
+      "title": "DCE 2027 New Year holiday: closed 1-3 Jan, no night session 31 Dec 2026, reopens 4 Jan 2027",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Internal testing on 26 December 2026 (Saturday); listed systems suspend external services during testing."
+      },
+      "evidenceQuotes": [
+        "定于2026年12月26日（周六）开展内部测试",
+        "会员服务系统、数字仓单系统、期转现平台和集中开户平台等系统暂停对外服务",
+        "0411-84808859、0411-84808405"
+      ],
+      "exchange": "DCE",
+      "id": "dce-84fa0f99d826f790aa7f:notice",
+      "limitations": "The notice does not state testing start or end times or list every affected system ('等系统'). It does not mention any change to trading sessions.",
+      "metrics": [],
+      "noticeId": "dce-84fa0f99d826f790aa7f",
+      "noticeUrl": "/notices/dce-84fa0f99d826f790aa7f/",
+      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625549.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "DCE's member service, digital warehouse receipt, EFP and centralized account-opening systems will suspend external services during internal testing.",
+        "time": "26 December 2026 (Saturday), during internal testing",
+        "timeLabel": "Timing",
+        "title": "Production systems suspended for internal testing"
+      },
+      "scope": "All relevant DCE market participants using the member service system, digital warehouse receipt system, EFP platform, centralized account-opening platform and other affected systems.",
+      "summary": "DCE announced that it will conduct internal testing on 26 December 2026 (Saturday). During testing, systems including the member service system, digital warehouse receipt system, exchange-for-physicals (EFP) platform and centralized account-opening platform will suspend external services. For urgent business needs, market participants can contact DCE at 0411-84808859 or 0411-84808405.",
+      "title": "DCE suspends member services, digital warehouse receipt, EFP and account-opening systems on 26 Dec 2026",
+      "topic": "delivery",
+      "topicLabel": "Delivery"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "settlement",
+        "text": "Fee change from 29 December 2026; treasury bond discount rate change from settlement on 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "标准仓单和国债作为保证金业务的手续费标准调整为0",
+        "国债作为保证金业务的折扣比率调整为90%",
+        "标准仓单作为保证金业务的折扣比率维持80%不变"
+      ],
+      "exchange": "DCE",
+      "id": "dce-98afb6994b4e6434e804:notice",
+      "limitations": "The notice does not state the previous fee level or the previous treasury bond discount rate. It does not name specific products or contracts.",
+      "metrics": [],
+      "noticeId": "dce-98afb6994b4e6434e804",
+      "noticeUrl": "/notices/dce-98afb6994b4e6434e804/",
+      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625555.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "Fees for using standard warehouse receipts and treasury bonds as margin become 0. The treasury bond discount rate is set at 90%, and warehouse receipts stay at 80%.",
+        "time": "Fees from 29 Dec 2026; bond discount rate from settlement on 29 Dec 2026",
+        "timeLabel": "Effective",
+        "title": "Securities-as-margin fees cut to 0, bond discount rate set at 90%"
+      },
+      "scope": "DCE members and clients using standard warehouse receipts or treasury bonds (securities) as margin.",
+      "summary": "DCE announced that, from 29 December 2026, the fee for using standard warehouse receipts and treasury bonds as margin is set to 0. From settlement on 29 December 2026, the discount rate for treasury bonds used as margin is set to 90%, while the discount rate for standard warehouse receipts used as margin stays at 80%. Members are asked to keep strengthening their management of this business and guide clients to take part in a compliant and orderly way.",
+      "title": "DCE sets securities-as-margin fees to 0 and treasury bond discount rate to 90% from 29 Dec 2026",
+      "topic": "margin-price-limits",
+      "topicLabel": "Margin and price limits"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Effective immediately from the notice date, 25 December 2026."
+      },
+      "evidenceQuotes": [
+        "取消工业硅期货指定交割仓库",
+        "新增中铝物流集团有限公司为工业硅期货交割仓库",
+        "上述事项自即日起生效。"
+      ],
+      "exchange": "GFEX",
+      "id": "gfex-09ea1ba509ec11a83b4a:notice",
+      "limitations": "The notice does not give reasons for the changes or any transitional arrangements for existing warrants or goods in storage. It does not state any changes to delivery premiums or storage capacity. Company names are kept in Chinese because no verified English names are given.",
+      "metrics": [],
+      "noticeId": "gfex-09ea1ba509ec11a83b4a",
+      "noticeUrl": "/notices/gfex-09ea1ba509ec11a83b4a/",
+      "officialUrl": "http://www.gfex.com.cn/gfex/tzts/202612/daa724c13fc64262a44a0554bf3a2cf4.shtml",
+      "productKeys": [
+        "GFEX:SI"
+      ],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "GFEX removed 5 industrial silicon futures delivery warehouses and added 中铝物流集团有限公司 at a Kunming storage site.",
+        "time": "Immediately from 25 December 2026",
+        "timeLabel": "Effective",
+        "title": "Industrial silicon delivery warehouses: 5 removed, 1 added"
+      },
+      "scope": "GFEX industrial silicon futures designated delivery warehouses, specifically the 5 named removed warehouses and the 1 named added warehouse.",
+      "summary": "GFEX Announcement [2026] No. 83 removes the designated delivery warehouse status of 5 industrial silicon futures warehouses: 云南云铝物流投资有限公司 (Kunming), 建发矿产集团有限公司 (Tianjin), 中国外运华中有限公司 (Chengdu), 中国物流股份有限公司 (Chengdu) and 中远海运物流供应链有限公司 (Shanghai). It adds 中铝物流集团有限公司 as an industrial silicon futures delivery warehouse. The new warehouse's storage site is the Yunnan sub-regional international logistics base in Kunming, the same site listed for the removed 云南云铝物流投资有限公司. The changes take effect immediately from the notice date, 25 December 2026.",
+      "title": "GFEX industrial silicon futures delivery warehouses: 5 removed, 1 added, effective 25 Dec 2026",
+      "topic": "delivery",
+      "topicLabel": "Delivery"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "settlement",
+        "text": "Fee change: from 29 December 2026. Treasury bond discount ratio: from settlement on 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "自2026年12月29日起，标准仓单和国债作为保证金业务的手续费标准调整为0",
+        "自2026年12月29日结算时起，国债作为保证金业务的折扣比率调整为90%",
+        "标准仓单作为保证金业务的折扣比率维持80%不变"
+      ],
+      "exchange": "GFEX",
+      "id": "gfex-28461ebbd117dd30166a:notice",
+      "limitations": "The notice does not state the previous fee level or the previous treasury bond discount ratio. It does not list the specific treasury bond issues or eligible receipts. It does not describe how the discount ratio is applied in margin calculations.",
+      "metrics": [],
+      "noticeId": "gfex-28461ebbd117dd30166a",
+      "noticeUrl": "/notices/gfex-28461ebbd117dd30166a/",
+      "officialUrl": "http://www.gfex.com.cn/gfex/tzts/202612/66cc1d021fe1496b82da50a2d6d98d04.shtml",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "Fees for using standard warehouse receipts and treasury bonds as margin become 0. The treasury bond discount ratio is set to 90%, and the warehouse receipt ratio stays at 80%.",
+        "time": "Fees: from 29 Dec 2026. Bond discount ratio: from settlement on 29 Dec 2026.",
+        "timeLabel": "Effective",
+        "title": "Fees for securities used as margin cut to 0"
+      },
+      "scope": "GFEX members and clients using standard warehouse receipts or treasury bonds as margin.",
+      "summary": "GFEX announced changes to its business of using securities as margin. From 29 December 2026, the fee for using standard warehouse receipts and treasury bonds as margin is set to 0. From settlement on 29 December 2026, the discount ratio for treasury bonds used as margin is set to 90%. The discount ratio for standard warehouse receipts used as margin stays at 80%.",
+      "title": "GFEX sets fees for warehouse receipts and treasury bonds as margin to 0, bond haircut ratio 90% from 29 Dec 2026",
+      "topic": "margin-price-limits",
+      "topicLabel": "Margin and price limits"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "trading-day",
+        "text": "From trading on 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "自2026年12月29日交易时起",
+        "日内平今仓交易手续费标准调整为成交金额的万分之一",
+        "附件：多晶硅期货相关合约交易手续费标准一览表"
+      ],
+      "exchange": "GFEX",
+      "id": "gfex-3a610ebf6866bfb0948c:notice",
+      "limitations": "The notice refers to an attachment listing fee standards for the relevant contracts, which this summary does not reproduce. The notice does not state the previous fee level or the reason for the adjustment.",
+      "metrics": [],
+      "noticeId": "gfex-3a610ebf6866bfb0948c",
+      "noticeUrl": "/notices/gfex-3a610ebf6866bfb0948c/",
+      "officialUrl": "http://www.gfex.com.cn/gfex/tzts/202612/86d20337c24e445daa9d641174e270e5.shtml",
+      "productKeys": [
+        "GFEX:PS"
+      ],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "GFEX sets the intraday close-today fee for polysilicon futures PS2701 to PS2712 at one ten-thousandth of transaction value.",
+        "time": "From trading on 29 December 2026",
+        "timeLabel": "Effective",
+        "title": "Polysilicon intraday close-today fee adjusted"
+      },
+      "scope": "GFEX members; polysilicon futures contracts PS2701, PS2702, PS2703, PS2704, PS2705, PS2706, PS2707, PS2708, PS2709, PS2710, PS2711 and PS2712, intraday close-today trades only.",
+      "summary": "GFEX announced that from trading on 29 December 2026, the intraday close-today (日内平今仓) transaction fee for polysilicon futures contracts PS2701 through PS2712 will be one ten-thousandth (万分之一) of transaction value. The notice concerns transaction fees only and does not state any change to other fee categories or contracts.",
+      "title": "GFEX polysilicon PS2701-PS2712 intraday close-today fee set to one ten-thousandth from 29 Dec 2026",
+      "topic": "fees-order-size",
+      "topicLabel": "Fees and order size"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "date",
+        "text": "Effective from 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "经上海国际能源交易中心董事会审议通过，并已报告中国证监会",
+        "自2026年12月29日起实施",
+        "如与中文文本不一致，以中文文本为准"
+      ],
+      "exchange": "INE",
+      "id": "ine-1e251c05b94a9b9daf10:notice",
+      "limitations": "The notice text does not describe the specific amendments. The revisions appear only in the attached comparison table and amended rules, which this summary does not reproduce.",
+      "metrics": [],
+      "noticeId": "ine-1e251c05b94a9b9daf10",
+      "noticeUrl": "/notices/ine-1e251c05b94a9b9daf10/",
+      "officialUrl": "https://www.ine.cn/publicnotice/notice/202612/t20261225_834637.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "INE published amendments to its Settlement Rules, approved by its board and reported to the CSRC. The changes are detailed in the attachments.",
+        "time": "From 29 December 2026",
+        "timeLabel": "Effective",
+        "title": "Amended INE Settlement Rules published"
+      },
+      "scope": "INE Settlement Rules; applies to participants subject to INE settlement rules.",
+      "summary": "On 25 December 2026, INE published an amendment to its Settlement Rules (上海国际能源交易中心结算细则（修订案）), effective from 29 December 2026. The INE board approved the amendment, and it has been reported to the CSRC. An English text is available on INE's official English website for reference only, and the Chinese text prevails in case of inconsistency.",
+      "title": "INE publishes amended Settlement Rules (结算细则 revision), effective 29 December 2026",
+      "topic": "rules-amendments",
+      "topicLabel": "Rules amendments"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "settlement",
+        "text": "Fee change from 29 December 2026; discount ratio change from settlement on 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "自2026年12月29日起，标准仓单和国债作为保证金业务的手续费标准调整为0",
+        "国债作为保证金业务的折扣比率调整为90%",
+        "标准仓单作为保证金业务的折扣比率维持80%不变"
+      ],
+      "exchange": "INE",
+      "id": "ine-a794b91c534ab6ba499b:notice",
+      "limitations": "The notice does not state the previous fee level or the previous treasury bond discount ratio. It does not list specific bonds or warehouse receipts, and it does not change trading margin rates or price limits.",
+      "metrics": [],
+      "noticeId": "ine-a794b91c534ab6ba499b",
+      "noticeUrl": "/notices/ine-a794b91c534ab6ba499b/",
+      "officialUrl": "https://www.ine.cn/publicnotice/notice/202612/t20261225_834651.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "Fees for using standard warehouse receipts and treasury bonds as margin are set to 0. The treasury bond discount ratio becomes 90%, and warehouse receipts stay at 80%.",
+        "time": "Fees from 29 Dec 2026; discount ratio from settlement on 29 Dec 2026",
+        "timeLabel": "Effective",
+        "title": "Securities-as-margin fees set to 0, bond discount ratio 90%"
+      },
+      "scope": "INE members and their clients that use standard warehouse receipts or treasury bonds as margin.",
+      "summary": "INE announced changes to its business of using securities as margin. From 29 December 2026, the fee for using standard warehouse receipts and treasury bonds as margin is set to 0. From settlement on 29 December 2026, the discount ratio for treasury bonds used as margin is set to 90%, while the ratio for standard warehouse receipts stays at 80%. Members are asked to keep strengthening management of the business and guide clients to take part in a compliant, orderly way.",
+      "title": "INE sets securities-as-margin fees to 0 and treasury bond discount ratio to 90% from 29 Dec 2026",
+      "topic": "margin-price-limits",
+      "topicLabel": "Margin and price limits"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "settlement",
+        "text": "Fee change from 29 December 2026; treasury bond discount ratio from settlement on 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "标准仓单和国债作为保证金业务的手续费标准调整为0",
+        "自2026年12月29日结算时起，国债作为保证金业务的折扣比率调整为90%",
+        "标准仓单作为保证金业务的折扣比率维持80%不变"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-0ae727551ebc5bb06ab7:notice",
+      "limitations": "The notice does not state the previous fee level or the previous treasury bond discount ratio, so no direction of change is implied. It does not change trading margin rates or price limits.",
+      "metrics": [],
+      "noticeId": "shfe-0ae727551ebc5bb06ab7",
+      "noticeUrl": "/notices/shfe-0ae727551ebc5bb06ab7/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261225_834653.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "The fee for using standard warrants and treasury bonds as margin becomes 0. The treasury bond discount ratio is set at 90%, and standard warrants stay at 80%.",
+        "time": "Fee from 29 Dec 2026; bond ratio from settlement on 29 Dec 2026",
+        "timeLabel": "Effective",
+        "title": "Securities-as-margin fee set to 0, bond discount ratio 90%"
+      },
+      "scope": "SHFE members and their clients using standard warrants or treasury bonds as margin.",
+      "summary": "SHFE announced changes to its business of using securities as margin. From 29 December 2026, the fee for using standard warrants and treasury bonds as margin is set to 0. From settlement on 29 December 2026, the discount ratio for treasury bonds used as margin is set to 90%, and the ratio for standard warrants stays at 80%. SHFE asked members to keep strengthening management of this business and to guide clients to take part in a compliant, orderly way based on their actual trading.",
+      "title": "SHFE sets fee to 0 for standard warrants and treasury bonds as margin, bond discount ratio 90%, from 29 Dec 2026",
+      "topic": "margin-price-limits",
+      "topicLabel": "Margin and price limits"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "From the date of the announcement (25 December 2026), products bearing the new brands may generate standard warehouse receipts."
+      },
+      "evidenceQuotes": [
+        "同意江苏永钢集团有限公司变更“联峰”牌螺纹钢产品标牌",
+        "自公告之日起，使用新产品标牌的产品可生成标准仓单",
+        "已生成的标准仓单继续有效直至有效期届满"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-44c4324f97f0b9dd7d87:notice",
+      "limitations": "The notice text does not describe the new brand marks themselves; the specific brand changes appear only as listed items, likely shown as images, and are not reproduced here. The text gives no reason for the changes.",
+      "metrics": [],
+      "noticeId": "shfe-44c4324f97f0b9dd7d87",
+      "noticeUrl": "/notices/shfe-44c4324f97f0b9dd7d87/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261225_834636.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "SHFE approved new registered brands for 联峰 rebar and 太钢 hot-rolled coil. Products under the old brands made before the notice still qualify for warehouse receipts.",
+        "time": "From the announcement date, 25 December 2026",
+        "timeLabel": "Effective",
+        "title": "Brand changes approved for 联峰 rebar and 太钢 hot-rolled coil"
+      },
+      "scope": "SHFE rebar and hot-rolled coil delivery brands registered by 江苏永钢集团有限公司 (\"联峰\" rebar) and 山西太钢不锈钢股份有限公司 (\"太钢\" hot-rolled coil).",
+      "summary": "SHFE approved changes to registered product brands for two steel delivery brands: 江苏永钢集团有限公司's \"联峰\" rebar and 山西太钢不锈钢股份有限公司's \"太钢\" hot-rolled coil. From the announcement date, products under the new brands may generate standard warehouse receipts. Products made before that date under the original brands may still generate receipts, and existing receipts remain valid until they expire.",
+      "title": "SHFE approves product brand changes for 联峰 rebar and 太钢 hot-rolled coil, effective 25 Dec 2026",
+      "topic": "delivery",
+      "topicLabel": "Delivery"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "date",
+        "text": "Effective from 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "经上海期货交易所理事会审议通过，并已报告中国证监会",
+        "自2026年12月29日起实施",
+        "如与中文文本不一致，以中文文本为准"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-4dc81dd7fc2a92228c66:notice",
+      "limitations": "The specific amended provisions appear only in the attachments, a revision comparison table and the amended rules, which this summary does not reproduce. The notice text does not state what changed.",
+      "metrics": [],
+      "noticeId": "shfe-4dc81dd7fc2a92228c66",
+      "noticeUrl": "/notices/shfe-4dc81dd7fc2a92228c66/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261225_834639.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "SHFE published amendments to its Settlement Management Rules, approved by its board and reported to the CSRC, taking effect on 29 December 2026.",
+        "time": "From 29 December 2026",
+        "timeLabel": "Effective",
+        "title": "Amended Settlement Management Rules take effect"
+      },
+      "scope": "The SHFE Settlement Management Rules, as they apply to settlement at SHFE.",
+      "summary": "SHFE published amendments to the Shanghai Futures Exchange Settlement Management Rules (结算管理办法). The board of the exchange approved the amendments, they have been reported to the CSRC, and they take effect from 29 December 2026. An English text is on the SHFE official English website for reference only. If it differs from the Chinese text, the Chinese text prevails.",
+      "title": "SHFE publishes amended Settlement Management Rules, effective 29 December 2026",
+      "topic": "rules-amendments",
+      "topicLabel": "Rules amendments"
+    },
+    {
+      "effective": {
+        "date": "2026-12-29",
+        "kind": "date",
+        "text": "Effective from 29 December 2026."
+      },
+      "evidenceQuotes": [
+        "经上海国际能源交易中心董事会审议通过，并已报告中国证监会",
+        "自2026年12月29日起实施",
+        "如与中文文本不一致，以中文文本为准"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-e050b33c3be39096f76b:notice",
+      "limitations": "The specific amendments are set out only in the attachments: a comparison table of revisions and the amended rules. This summary does not describe what changed. The English text is for reference only, and the Chinese text prevails.",
+      "metrics": [],
+      "noticeId": "shfe-e050b33c3be39096f76b",
+      "noticeUrl": "/notices/shfe-e050b33c3be39096f76b/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261225_834638.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-25",
+      "qualification": null,
+      "reading": {
+        "brief": "INE published amended Settlement Rules approved by its board and reported to the CSRC. The changes appear in an attached comparison table.",
+        "time": "From 29 December 2026",
+        "timeLabel": "Effective",
+        "title": "INE amended Settlement Rules published"
+      },
+      "scope": "INE Settlement Rules, which apply to participants in INE settlement.",
+      "summary": "SHFE republished the following INE announcement. INE published the amended Shanghai International Energy Exchange Settlement Rules (Notice 〔2026〕149号), which take effect on 29 December 2026. The INE board approved the amendments, and they have been reported to the CSRC. An English text is on INE's official English website for reference only, and the Chinese text prevails if the two differ.",
+      "title": "SHFE republication: INE publishes amended Settlement Rules, effective 29 December 2026",
+      "topic": "rules-amendments",
+      "topicLabel": "Rules amendments"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Full-market test date: 26 December 2026 (Saturday)."
+      },
+      "evidenceQuotes": [
+        "将于2026年12月26日（周六）开展全市场测试",
+        "相关事宜请参见《交易系统测试指南》（附件）",
+        "值班电话：021-68400802"
+      ],
+      "exchange": "INE",
+      "id": "ine-992698c0ef29541b7179:notice",
+      "limitations": "Test procedures, schedules and participation requirements are only in the attached Trading System Test Guide, which this summary does not reproduce. The notice does not name specific products, contracts or system changes.",
+      "metrics": [],
+      "noticeId": "ine-992698c0ef29541b7179",
+      "noticeUrl": "/notices/ine-992698c0ef29541b7179/",
+      "officialUrl": "https://www.ine.cn/publicnotice/notice/202612/t20261223_834595.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-23",
+      "qualification": null,
+      "reading": {
+        "brief": "INE will run a full-market trading system test, with arrangements set out in the attached Trading System Test Guide.",
+        "time": "26 December 2026 (Saturday)",
+        "timeLabel": "Timing",
+        "title": "Full-market trading system test scheduled"
+      },
+      "scope": "All relevant entities (各有关单位) participating in the INE full-market test.",
+      "summary": "INE announced that it will hold a full-market trading system test on 26 December 2026 (Saturday) for relevant entities. Details of the test arrangements are in the attached Trading System Test Guide. Questions can be directed to the exchange's Information Technology Department No. 1 by duty phone 021-68400802 or email tech@shfe.com.cn.",
+      "title": "INE full-market trading system test on Saturday 26 December 2026",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "From the date of the announcement, dated 23 December 2026."
+      },
+      "evidenceQuotes": [
+        "“WMSQ”牌电解镍（电积工艺，Ni99.96）在我所注册，注册产能5万吨，执行标准价",
+        "自公告之日起，上述产品可用于我所镍期货合约的履约交割",
+        "每交割单位（6吨）：约4捆组成"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-c4d120a0b30cb14c3f84:notice",
+      "limitations": "This summary does not reproduce the product marking image or full packaging specifications. It does not establish premiums or discounts beyond the stated standard price, warehouse arrangements, or any other brands' status.",
+      "metrics": [],
+      "noticeId": "shfe-c4d120a0b30cb14c3f84",
+      "noticeUrl": "/notices/shfe-c4d120a0b30cb14c3f84/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261223_834599.html",
+      "productKeys": [
+        "SHFE:NI"
+      ],
+      "publishedDate": "2026-12-23",
+      "qualification": null,
+      "reading": {
+        "brief": "SHFE registered WMSQ brand electrolytic nickel (Ni99.96, electrowinning) with 50,000 tonnes capacity at standard price, deliverable against nickel futures.",
+        "time": "From announcement date, 23 Dec 2026",
+        "timeLabel": "Effective",
+        "title": "WMSQ electrolytic nickel registered for SHFE nickel delivery"
+      },
+      "scope": "“WMSQ” brand electrolytic nickel (Ni99.96, electrowinning process) produced by 浙江伟明盛青能源新材料有限公司, for delivery on SHFE nickel futures contracts.",
+      "summary": "SHFE approved registration of “WMSQ” brand electrolytic nickel (electrowinning process, Ni99.96) produced by 浙江伟明盛青能源新材料有限公司. The registered capacity is 50,000 tonnes, and the brand is subject to the standard price. From the announcement date of 23 December 2026, the product may be used for delivery against SHFE nickel futures contracts. Each 6-tonne delivery unit consists of about 4 bundles of about 1,500 kg each.",
+      "title": "SHFE registers WMSQ electrolytic nickel (Ni99.96, electrowinning) for nickel delivery from 23 Dec 2026",
+      "topic": "delivery",
+      "topicLabel": "Delivery"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Test date: Saturday, 26 December 2026."
+      },
+      "evidenceQuotes": [
+        "上海期货交易所将于2026年12月26日（周六）开展全市场测试",
+        "相关事宜请参见《交易系统测试指南》（附件）",
+        "值班电话：021-68400802"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-dac4e240a7ccf5da1c90:notice",
+      "limitations": "Test procedures, schedules and participation requirements are in the attached Trading System Test Guide, which this summary does not reproduce. The notice does not announce any change to trading rules, margins or limits.",
+      "metrics": [],
+      "noticeId": "shfe-dac4e240a7ccf5da1c90",
+      "noticeUrl": "/notices/shfe-dac4e240a7ccf5da1c90/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261223_834596.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-23",
+      "qualification": null,
+      "reading": {
+        "brief": "SHFE will run a market-wide trading system test on Saturday, 26 December 2026. Details are in the attached test guide.",
+        "time": "Saturday, 26 December 2026",
+        "timeLabel": "Timing",
+        "title": "Market-wide trading system test scheduled"
+      },
+      "scope": "All relevant units (各有关单位) participating in the SHFE market-wide test.",
+      "summary": "SHFE announced that it will hold a market-wide trading system test on Saturday, 26 December 2026, for all relevant units. Details are in the attached Trading System Test Guide. Questions go to the exchange's Information Technology Department No. 1 at 021-68400802 or tech@shfe.com.cn.",
+      "title": "SHFE market-wide trading system test on Saturday 26 December 2026",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "See the official notice for timing."
+      },
+      "evidenceQuotes": [
+        "收到白银有色集团股份有限公司报送的申请白银有色金属公司退会相关文件",
+        "根据《上海期货交易所会员管理办法》等规定",
+        "批复同意白银有色金属公司的退会申请"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-344ed334e182d148019d:notice",
+      "limitations": "The notice does not state an effective date for the withdrawal, the reasons for it, or any arrangements for open positions or clients. No impact on other members or products is inferred.",
+      "metrics": [],
+      "noticeId": "shfe-344ed334e182d148019d",
+      "noticeUrl": "/notices/shfe-344ed334e182d148019d/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834580.html",
+      "productKeys": [],
+      "publishedDate": "2026-12-22",
+      "qualification": null,
+      "reading": {
+        "brief": "SHFE approved the membership withdrawal application of 白银有色金属公司, member number 0026, under its member management rules.",
+        "title": "Membership withdrawal of member 0026 approved"
+      },
+      "scope": "SHFE member 白银有色金属公司 (member number 0026) only.",
+      "summary": "In notice 〔2026〕305号 dated 22 December 2026, SHFE announced that it approved the membership withdrawal application of 白银有色金属公司 (member number 0026). The exchange said it had received the withdrawal application documents from 白银有色集团股份有限公司. It approved the application under the 《上海期货交易所会员管理办法》 and other regulations.",
+      "title": "SHFE approves membership withdrawal of member 0026 白银有色金属公司",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "The opening-position suspension runs for 2 months starting the day after 李晔 receives the violation decision letter."
+      },
+      "evidenceQuotes": [
+        "李晔账户和他人账户在黄金、铸造铝合金合约上存在相互交易行为",
+        "给予李晔通报批评处分",
+        "给予李晔自收到违规处理决定书次日起暂停开仓交易2个月的处分"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-a826a31b07fb0d9a3ce2:notice",
+      "limitations": "The notice does not name the other accounts, the specific contract months or the trading volumes. It does not state calendar start or end dates for the suspension. No market-wide restriction is implied.",
+      "metrics": [],
+      "noticeId": "shfe-a826a31b07fb0d9a3ce2",
+      "noticeUrl": "/notices/shfe-a826a31b07fb0d9a3ce2/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834582.html",
+      "productKeys": [
+        "SHFE:AD"
+      ],
+      "publishedDate": "2026-12-22",
+      "qualification": null,
+      "reading": {
+        "brief": "SHFE publicly criticised 李晔 for trading with other accounts in gold and cast aluminium alloy contracts. It suspended his opening of new positions for 2 months.",
+        "time": "2-month suspension from the day after the decision letter is received",
+        "timeLabel": "Timing",
+        "title": "Trader penalised for wash trades in gold and aluminium alloy"
+      },
+      "scope": "The individual 李晔 (male, born 1977, household registration in Liaoning) only. Related futures companies are urged to strengthen client compliance education and the monitoring of online trading.",
+      "summary": "SHFE Decision 〔2026〕307 dated 2026-12-22 found that on 2 February 2026 the account of 李晔 and other accounts traded with each other in gold and cast aluminium alloy contracts, which violates the SHFE Rules on Handling Violations. SHFE issued a public criticism. It also ordered correction and suspended 李晔 from opening new positions for 2 months, starting the day after he receives the decision letter. The penalty is recorded in the securities and futures market integrity database.",
+      "title": "SHFE disciplines 李晔 for wash trades in gold and cast aluminium alloy: 2-month opening suspension",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "The 6-month suspension of opening trades starts on the day after 钱赢赢 receives the decision. No calendar date is stated."
+      },
+      "evidenceQuotes": [
+        "钱赢赢账户与他人账户在铅期货合约上存在相互交易行为",
+        "暂停开仓交易6个月的处分",
+        "并处钱赢赢罚款2万元"
+      ],
+      "exchange": "SHFE",
+      "id": "shfe-de1b05e2d8426ca99bc7:notice",
+      "limitations": "The notice does not name the other accounts, the specific lead contract months or the futures company involved. It does not state the calendar start date of the suspension.",
+      "metrics": [],
+      "noticeId": "shfe-de1b05e2d8426ca99bc7",
+      "noticeUrl": "/notices/shfe-de1b05e2d8426ca99bc7/",
+      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261222_834581.html",
+      "productKeys": [
+        "SHFE:PB"
+      ],
+      "publishedDate": "2026-12-22",
+      "qualification": null,
+      "reading": {
+        "brief": "钱赢赢 received a public censure, a 6-month opening-trade suspension and a 20,000 yuan fine for trading with other accounts in lead futures.",
+        "time": "6-month suspension starts the day after receipt of the decision",
+        "timeLabel": "Effective",
+        "title": "Lead futures matched trading draws censure and fine"
+      },
+      "scope": "Individual client 钱赢赢 and his trading in lead futures contracts. Related futures companies are asked to strengthen client compliance education and online trading monitoring.",
+      "summary": "SHFE announced disciplinary decision 〔2026〕306号 against 钱赢赢, whose account traded with other accounts in lead futures contracts from 2 July 2025 to 21 November 2025. SHFE found this violated its Rules on Handling Violations. It ordered correction and imposed a public censure, a 6-month suspension of opening trades starting the day after receipt of the decision, and a fine of 20,000 yuan.",
+      "title": "SHFE disciplinary decision: 钱赢赢 penalised for matched trades in lead futures, 6-month opening ban",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
+    {
+      "effective": {
+        "date": null,
+        "kind": "unspecified",
+        "text": "Public notice period ends on 23 December 2026."
+      },
+      "evidenceQuotes": [
+        "交易能力赛道共评选出810名获奖学生、16家获奖合作单位",
+        "研究能力赛道共评出60支获奖团队及指导教师、6家获奖合作单位",
+        "公示期截止至2026年12月23日"
+      ],
+      "exchange": "CZCE",
+      "id": "czce-652ca281aa81f04186dc:notice",
+      "limitations": "The winner names are only in Attachments 1-5, which this summary does not reproduce. This is a competition result notice, not a change to trading, margin or position rules. The objection email address and the contact details required with an objection are not reproduced here, so check the official notice before submitting.",
+      "metrics": [],
+      "noticeId": "czce-652ca281aa81f04186dc",
+      "noticeUrl": "/notices/czce-652ca281aa81f04186dc/",
+      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/fbe6b82f6b3a444fa0769ad3d2233e5d.htm",
+      "productKeys": [],
+      "publishedDate": "2026-12-21",
+      "qualification": null,
+      "reading": {
+        "brief": "CZCE named 810 trading-track students, 60 research teams and 147 universities as winners of its student derivatives contest. Objections can be raised by real-name email.",
+        "time": "Public notice period ends 23 December 2026",
+        "timeLabel": "Timing",
+        "title": "Winners named in 9th Zhengshangsuo Cup student contest"
+      },
+      "scope": "Participants, partner organisations, supervising teachers and universities in the 9th 郑商所杯 university student financial derivatives competition; no trading rules or contracts are affected.",
+      "summary": "CZCE published the winners of the 9th 郑商所杯 university student financial derivatives competition, the first edition with separate trading and research tracks. The trading track named 810 winning students and 16 partner organisations. The research track named 60 winning teams with their supervising teachers and 6 partner organisations. 147 universities were also recognised; objections may be raised by real-name email until 23 December 2026.",
+      "title": "CZCE 9th Zhengshangsuo Cup student derivatives contest winners: objections until 23 Dec 2026",
+      "topic": "compliance",
+      "topicLabel": "Compliance"
+    },
     {
       "effective": {
         "date": null,
@@ -1080,1117 +2147,16 @@
       "title": "SHFE approves 青岛港国际物流 cancelling pulp, butadiene rubber, natural rubber storage sites, 15 Dec 2026",
       "topic": "delivery",
       "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "From the date of the announcement, 14 December 2026."
-      },
-      "evidenceQuotes": [
-        "同意赤峰金通铜业有限公司生产的“金通煜晟”牌阴极铜变更产品标识",
-        "自公告之日起，上述产品可用于我中心阴极铜期货合约的履约交割",
-        "使用原产品标识的产品不得生成标准仓单，原已生成的标准仓单可继续使用直至注销"
-      ],
-      "exchange": "INE",
-      "id": "ine-2c9539b7c24781eb041d:notice",
-      "limitations": "The notice text does not describe the original or new product marks, which appear in the official notice only under the headings for each. This summary does not reproduce them or the underlying registration requirements.",
-      "metrics": [],
-      "noticeId": "ine-2c9539b7c24781eb041d",
-      "noticeUrl": "/notices/ine-2c9539b7c24781eb041d/",
-      "officialUrl": "https://www.ine.cn/publicnotice/notice/202612/t20261214_834454.html",
-      "productKeys": [
-        "INE:BC"
-      ],
-      "publishedDate": "2026-12-14",
-      "qualification": null,
-      "reading": {
-        "brief": "INE approved a new product mark for 金通煜晟 cathode copper for delivery. Original-mark product cannot generate new warrants, but existing warrants remain usable until cancelled.",
-        "time": "From the announcement date, 14 December 2026",
-        "timeLabel": "Effective",
-        "title": "Product-mark change for 金通煜晟 cathode copper approved"
-      },
-      "scope": "\"金通煜晟\" brand cathode copper produced by 赤峰金通铜业有限公司, for delivery against INE cathode copper futures contracts.",
-      "summary": "INE approved 赤峰金通铜业有限公司's application to change the product mark of its \"金通煜晟\" brand cathode copper. From the notice date, 14 December 2026, the product may be used for delivery against INE cathode copper futures contracts. Product bearing the original mark may not generate new standard warrants, but warrants already generated may continue to be used until cancelled.",
-      "title": "INE approves product-mark change for 金通煜晟 cathode copper, effective 14 Dec 2026",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "From the date of the announcement, 14 December 2026."
-      },
-      "evidenceQuotes": [
-        "同意山东招金金银精炼有限公司的注册企业名称变更为山东招金金银精炼股份有限公司",
-        "“招金”牌金锭和银锭其他注册信息不变",
-        "原已生成的标准仓单可继续使用直至注销"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-0dd73acbf9be407fa025:notice",
-      "limitations": "The notice does not give a verified English company name or list the specific registration details that remain unchanged. This summary does not establish which contracts or warehouses hold existing receipts.",
-      "metrics": [],
-      "noticeId": "shfe-0dd73acbf9be407fa025",
-      "noticeUrl": "/notices/shfe-0dd73acbf9be407fa025/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261214_834456.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-14",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE approved the new registered name 山东招金金银精炼股份有限公司. Products under the old name can no longer generate warehouse receipts, but existing receipts stay usable until cancelled.",
-        "time": "From the announcement date, 14 December 2026",
-        "timeLabel": "Effective",
-        "title": "招金 gold and silver ingot registrant name changed"
-      },
-      "scope": "招金-brand gold ingots and silver ingots registered for SHFE delivery, and standard warehouse receipts for products bearing the former name 山东招金金银精炼有限公司.",
-      "summary": "SHFE approved changing the registered enterprise name of 山东招金金银精炼有限公司 to 山东招金金银精炼股份有限公司 under its precious metals registration rules. Other registration information for 招金-brand gold ingots and silver ingots is unchanged. From the announcement date, 14 December 2026, products bearing the old company name may not generate standard warehouse receipts. Receipts already generated may continue to be used until cancelled.",
-      "title": "SHFE: 招金 gold and silver ingot registrant renamed 山东招金金银精炼股份有限公司 from 14 Dec 2026",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "From the announcement date, 14 December 2026."
-      },
-      "evidenceQuotes": [
-        "同意云南铝业股份有限公司等注册企业生产的注册品牌产品调整产品标识和外形尺寸",
-        "同意遵义铝业股份有限公司取消单块20公斤规格“黔星”牌铝锭注册品牌资格",
-        "原已生成的标准仓单可继续使用直至注销"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-6647ec93439b3f329544:notice",
-      "limitations": "The full list of affected enterprises, brands, products and the specific marking and dimension changes appears only in the attachment, which this summary does not reproduce. The notice does not name the specific futures contracts affected.",
-      "metrics": [],
-      "noticeId": "shfe-6647ec93439b3f329544",
-      "noticeUrl": "/notices/shfe-6647ec93439b3f329544/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261214_834455.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-14",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE approved marking and size changes for registered brands of 云南铝业股份有限公司 and others, and cancelled the 20 kg 黔星 aluminium ingot brand. Existing warrants stay valid until cancelled.",
-        "time": "From the announcement date, 14 December 2026",
-        "timeLabel": "Effective",
-        "title": "Brand marking changes approved, 20kg 黔星 ingot delisted"
-      },
-      "scope": "Registered-brand products of 云南铝业股份有限公司 and other registered enterprises listed in the attachment, and 遵义铝业股份有限公司's 20 kg 黔星 aluminium ingot, for delivery under the relevant SHFE futures contracts.",
-      "summary": "SHFE approved changes to product markings and dimensions for registered-brand products of 云南铝业股份有限公司 and other registered enterprises, effective from the announcement date of 14 December 2026. These products may be used for delivery under the relevant SHFE futures contracts. Products with the old markings and dimensions may not generate new standard warrants, but existing warrants remain usable until cancelled. SHFE also cancelled the registered-brand status of 遵义铝业股份有限公司's 20 kg-per-ingot 黔星 aluminium ingot on the same terms.",
-      "title": "SHFE approves registered-brand marking and size changes; 20kg 黔星 aluminium ingot delisted from 14 Dec 2026",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Comment deadline: 18 December 2026, inclusive. No effective date is stated."
-      },
-      "evidenceQuotes": [
-        "拟修订《中国金融期货交易所交易细则》等业务规则",
-        "由期货风险管理子公司回归期货公司经营",
-        "于2026年12月18日之前（含该日）反馈至我所"
-      ],
-      "exchange": "CFFEX",
-      "id": "cffex-083a00cd44b26d632ea7:notice",
-      "limitations": "The draft text, the comparison table and the explanatory note are in the attachments and are not summarised here. The specific rules and provisions to be changed are not identified in the notice body. These are proposals only, not current rules.",
-      "metrics": [],
-      "noticeId": "cffex-083a00cd44b26d632ea7",
-      "noticeUrl": "/notices/cffex-083a00cd44b26d632ea7/",
-      "officialUrl": "http://www.cffex.com.cn/cn/jysdt/20261211/48923.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "CFFEX proposes amending its Trading Rules and other rules so that market-making and derivatives hedging business can move from risk management subsidiaries back to futures companies.",
-        "time": "Comments due by 18 December 2026, inclusive",
-        "timeLabel": "Comments",
-        "title": "Proposed rule changes for futures firms' business return"
-      },
-      "scope": "CFFEX's Trading Rules and other business rules, in connection with futures market-making and derivatives hedging trading business returning from futures risk management subsidiaries to futures companies.",
-      "summary": "CFFEX is seeking public comment on proposed amendments to the CFFEX Trading Rules and other business rules. The amendments are intended to implement the newly revised Measures for the Supervision and Administration of Futures Companies and to support moving futures market-making and derivatives hedging trading business from futures risk management subsidiaries back to futures companies. Written or email comments are due by 18 December 2026, inclusive. This is a proposal, and no effective date is stated.",
-      "title": "CFFEX consults on rule amendments for futures firms' business return; comments due 18 Dec 2026",
-      "topic": "consultations",
-      "topicLabel": "Consultations"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "The contracts are scheduled to list on 14 December 2026."
-      },
-      "evidenceQuotes": [
-        "国债期货合约TF2709、T2709、TS2709和TL2709将于2026年12月14日挂牌上市",
-        "现公布各合约可交割国债范围及其转换因子",
-        "相关信息可在参与人服务平台及交易所网站查询"
-      ],
-      "exchange": "CFFEX",
-      "id": "cffex-876961c240b2ce3e2f27:notice",
-      "limitations": "The specific deliverable bonds and conversion factor values are only in the attachments (Attachments 1-4, CSV files). This summary does not reproduce them.",
-      "metrics": [],
-      "noticeId": "cffex-876961c240b2ce3e2f27",
-      "noticeUrl": "/notices/cffex-876961c240b2ce3e2f27/",
-      "officialUrl": "http://www.cffex.com.cn/cn/jystz/20261211/48922.html",
-      "productKeys": [
-        "CFFEX:T",
-        "CFFEX:TF",
-        "CFFEX:TL",
-        "CFFEX:TS"
-      ],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "CFFEX published deliverable treasury bonds and conversion factors for TF2709, T2709, TS2709 and TL2709 in 4 attachments.",
-        "time": "Contracts list on 14 December 2026",
-        "timeLabel": "Timing",
-        "title": "Deliverable bonds and conversion factors for 2709 bond futures"
-      },
-      "scope": "CFFEX members and participants in treasury bond futures contracts TF2709, T2709, TS2709 and TL2709.",
-      "summary": "CFFEX published the range of deliverable treasury bonds and their conversion factors for treasury bond futures contracts TF2709, T2709, TS2709 and TL2709. The exchange states these contracts will be listed on 14 December 2026. The bond lists and conversion factors are in four CSV attachments, and the information is also available on the participant service platform and the exchange website.",
-      "title": "CFFEX deliverable bonds and conversion factors for TF2709, T2709, TS2709, TL2709 (listing 14 Dec 2026)",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Listing and first trading: 14 December 2026."
-      },
-      "evidenceQuotes": [
-        "TF2709合约的挂盘基准价为107.105元",
-        "T2709合约的挂盘基准价为110.345元",
-        "TL2709合约定于2026年12月14日上市交易"
-      ],
-      "exchange": "CFFEX",
-      "id": "cffex-99e089810c007a96d0f0:notice",
-      "limitations": "The notice states only listing dates and benchmark prices. It does not set margins, price limits, position limits or other contract terms for these contracts.",
-      "metrics": [],
-      "noticeId": "cffex-99e089810c007a96d0f0",
-      "noticeUrl": "/notices/cffex-99e089810c007a96d0f0/",
-      "officialUrl": "http://www.cffex.com.cn/cn/jystz/20261211/48920.html",
-      "productKeys": [
-        "CFFEX:T",
-        "CFFEX:TF",
-        "CFFEX:TL",
-        "CFFEX:TS"
-      ],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "TS2709, TF2709, T2709 and TL2709 start trading with benchmark prices of 102.838, 107.105, 110.345 and 119.35 yuan.",
-        "time": "Listing and first trading: 14 December 2026",
-        "timeLabel": "Effective",
-        "title": "Four new treasury futures 2709 contracts listed"
-      },
-      "scope": "CFFEX members; 2-year TS2709, 5-year TF2709, 10-year T2709 and 30-year TL2709 treasury bond futures contracts.",
-      "summary": "CFFEX announced that four new treasury bond futures contracts will start trading on 14 December 2026. The listing benchmark prices are 102.838 yuan for the 2-year TS2709, 107.105 yuan for the 5-year TF2709, 110.345 yuan for the 10-year T2709 and 119.35 yuan for the 30-year TL2709.",
-      "title": "CFFEX lists treasury futures TS2709, TF2709, T2709, TL2709 on 14 Dec 2026 with benchmark prices",
-      "topic": "contract-listing",
-      "topicLabel": "Contract listing"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "From the listing date of methanol futures contract 2712. The notice does not state a calendar date."
-      },
-      "evidenceQuotes": [
-        "本次修订部分适用于甲醇期货2712及后续合约",
-        "自甲醇期货2712合约挂牌之日起实施",
-        "已经郑州商品交易所第九届理事会第九次会议审议通过"
-      ],
-      "exchange": "CZCE",
-      "id": "czce-1f2ea214abfb5561f622:notice",
-      "limitations": "The notice body does not describe which rule provisions were changed. Those details appear only in Attachment 1 (amendment and comparison table) and Attachment 2 (clean revised text), which this summary does not reproduce. The listing date of contract 2712 is not stated.",
-      "metrics": [],
-      "noticeId": "czce-1f2ea214abfb5561f622",
-      "noticeUrl": "/notices/czce-1f2ea214abfb5561f622/",
-      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/6e99613196314c449640827ba619694f.htm",
-      "productKeys": [
-        "CZCE:MA"
-      ],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "CZCE published amended methanol futures business rules. The revised provisions apply to contract 2712 and later contracts, with the changes detailed in the attachments.",
-        "time": "From the listing date of methanol contract 2712",
-        "timeLabel": "Effective",
-        "title": "Methanol futures rules amended for 2712 onward"
-      },
-      "scope": "CZCE methanol futures contract 2712 and subsequent contracts.",
-      "summary": "CZCE published an amendment to its methanol futures business rules (郑州商品交易所甲醇期货业务细则). The amendment was approved at the 9th meeting of the exchange's 9th Council and reported to the CSRC. The revised provisions apply to methanol futures contract 2712 and subsequent contracts and take effect from the day the 2712 contract is listed. The specific rule changes are set out in the attached amendment, comparison table and clean revised text.",
-      "title": "CZCE amends methanol futures business rules for 2712 and later contracts, effective on 2712 listing",
-      "topic": "rules-amendments",
-      "topicLabel": "Rules amendments"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Comment deadline: on or before 18 December 2026 (inclusive), by email. No effective date is stated."
-      },
-      "evidenceQuotes": [
-        "支持期货公司从事期货做市交易和衍生品对冲交易业务",
-        "现向市场公开征求意见",
-        "于2026年12月18日之前（含该日）反馈至郑州商品交易所"
-      ],
-      "exchange": "CZCE",
-      "id": "czce-30782e951003a61b0379:notice",
-      "limitations": "The specific amended clauses are set out only in the attached revision explanation and comparison tables (drafts for comment), which this summary does not reproduce. The changes are proposals, not current rules, and no effective date is given.",
-      "metrics": [],
-      "noticeId": "czce-30782e951003a61b0379",
-      "noticeUrl": "/notices/czce-30782e951003a61b0379/",
-      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/a712a7b2a9694fbf8d07160ab2674f4d.htm",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "CZCE proposes amending 4 rules on trading, settlement, risk control and options to support futures companies' market-making and derivatives hedging business. This is a proposal only.",
-        "time": "By email on or before 18 December 2026, inclusive",
-        "timeLabel": "Comments",
-        "title": "Draft rule changes for futures firms' market-making and hedging"
-      },
-      "scope": "Proposed amendments to four CZCE rules: its Futures Trading, Futures Settlement, Futures Trading Risk Control and Options Trading management measures. The changes relate to futures companies conducting futures market-making and derivatives hedging business.",
-      "summary": "On 2026-12-11, CZCE published for public comment proposed amendments to four rules: its Futures Trading, Futures Settlement, Futures Trading Risk Control and Options Trading management measures. The changes are intended to support futures companies conducting futures market-making and derivatives hedging business, in line with the Measures for the Supervision and Administration of Futures Companies. Comments are due by email on or before 18 December 2026. This is a proposal, not an effective date.",
-      "title": "CZCE consults on rule changes for futures firms' market-making and derivatives hedging; comments by 18 Dec 2026",
-      "topic": "consultations",
-      "topicLabel": "Consultations"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Repealed from the publication date of the notice, 11 December 2026."
-      },
-      "evidenceQuotes": [
-        "《郑州商品交易所场外期权业务指引》自本公告发布之日起予以废止",
-        "郑州商品交易所 2026年12月11日"
-      ],
-      "exchange": "CZCE",
-      "id": "czce-4fc4d5773d266bbaf0a5:notice",
-      "limitations": "The notice gives no reason for the repeal and names no replacement rules or transitional arrangements. This summary does not establish how existing OTC option business is treated after the repeal.",
-      "metrics": [],
-      "noticeId": "czce-4fc4d5773d266bbaf0a5",
-      "noticeUrl": "/notices/czce-4fc4d5773d266bbaf0a5/",
-      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/52a358cd22de44acafc0966f12dfd60f.htm",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "CZCE has repealed its OTC Options Business Guidelines from the notice's publication date, with no replacement rules stated.",
-        "time": "From the publication date, 11 December 2026",
-        "timeLabel": "Effective",
-        "title": "CZCE repeals OTC Options Business Guidelines"
-      },
-      "scope": "The CZCE OTC Options Business Guidelines (《郑州商品交易所场外期权业务指引》) and participants in business under those guidelines.",
-      "summary": "CZCE announced in notice [2026] No. 196 that the 《郑州商品交易所场外期权业务指引》 (CZCE OTC Options Business Guidelines) is repealed with effect from the date the notice was published, 11 December 2026. The notice does not state any reason, replacement rules or transitional arrangements.",
-      "title": "CZCE repeals its OTC Options Business Guidelines, effective 11 Dec 2026",
-      "topic": "rules-amendments",
-      "topicLabel": "Rules amendments"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Effective immediately, from the date of the notice."
-      },
-      "evidenceQuotes": [
-        "指定厂库标准仓单最大量由150000吨扩大至240000吨",
-        "暂停介休市杰安煤化有限公司交割业务",
-        "上述事项自即日起生效"
-      ],
-      "exchange": "DCE",
-      "id": "dce-04a385108c10e2ef1b00:notice",
-      "limitations": "The notice text does not state reasons for the suspension or the withdrawal, or how long the suspension lasts. The warehouse directory and delivery fee rules are in the referenced attachments and are not reproduced here.",
-      "metrics": [],
-      "noticeId": "dce-04a385108c10e2ef1b00",
-      "noticeUrl": "/notices/dce-04a385108c10e2ef1b00/",
-      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625264.html",
-      "productKeys": [
-        "DCE:JM"
-      ],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "DCE raised receipt caps at the 博金煤业 and 海南浩通 coking coal factory warehouses to 240000 tonnes and daily shipping to 16000 tonnes, and suspended delivery at 介休市杰安煤化有限公司.",
-        "time": "Effective immediately",
-        "timeLabel": "Effective",
-        "title": "Coking coal delivery warehouse capacity changes and suspension"
-      },
-      "scope": "DCE coking coal delivery facilities: the factory warehouses of 博金煤业（唐山）有限公司 and 海南浩通供应链管理有限公司, delivery business of 介休市杰安煤化有限公司, and the 中铝国际贸易集团有限公司 group delivery branch warehouse in 乌拉特中旗.",
-      "summary": "DCE announced changes to coking coal delivery facilities, effective immediately. 博金煤业（唐山）有限公司's maximum standard receipt quantity rises from 150000 to 240000 tonnes and its daily shipping rate from 10000 to 16000 tonnes. 海南浩通供应链管理有限公司's maximum rises from 180000 to 240000 tonnes and its daily shipping rate from 12000 to 16000 tonnes. DCE suspended delivery business at 介休市杰安煤化有限公司 and approved 中铝国际贸易集团有限公司's withdrawal from its coking coal group delivery branch warehouse qualification.",
-      "title": "DCE coking coal: factory warehouse receipt caps raised to 240000 t, one delivery suspended, effective now",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Effective immediately (自即日起生效)."
-      },
-      "evidenceQuotes": [
-        "暂停襄阳正大农牧食品有限公司、夏津新希望六和农牧有限公司、中粮家佳康（河南）有限公司生猪集团交割库分库、指定车板交割场所交割业务",
-        "原“武汉市江夏区金龙畜禽有限责任公司”变更名称为“湖北金龙食品股份有限公司”",
-        "上述事项自即日起生效"
-      ],
-      "exchange": "DCE",
-      "id": "dce-675bb051d4092b4bac99:notice",
-      "limitations": "The notice does not state reasons for the suspensions or how long they will last. The full list of delivery warehouses and vehicle-board sites and the delivery fee rules are in the referenced attachments, which this summary does not reproduce.",
-      "metrics": [],
-      "noticeId": "dce-675bb051d4092b4bac99",
-      "noticeUrl": "/notices/dce-675bb051d4092b4bac99/",
-      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625260.html",
-      "productKeys": [
-        "DCE:LH"
-      ],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "DCE suspended live hog delivery at three companies' group warehouse branches and vehicle-board sites, and renamed one delivery site as 湖北金龙食品股份有限公司.",
-        "time": "Effective immediately",
-        "timeLabel": "Effective",
-        "title": "Live hog delivery suspended at three sites"
-      },
-      "scope": "DCE live hog futures delivery: the named group delivery warehouse branches and designated vehicle-board delivery sites of the three suspended companies, and the renamed 湖北金龙食品股份有限公司 site.",
-      "summary": "DCE suspended live hog delivery business at the group delivery warehouse branches and designated vehicle-board delivery sites of 襄阳正大农牧食品有限公司, 夏津新希望六和农牧有限公司 and 中粮家佳康（河南）有限公司. It also renamed the live hog delivery warehouse and vehicle-board delivery site 武汉市江夏区金龙畜禽有限责任公司 as 湖北金龙食品股份有限公司, which takes over its rights and obligations. Both changes take effect immediately.",
-      "title": "DCE live hog delivery: three delivery warehouse and vehicle-board sites suspended, one renamed, effective immediately",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Effective immediately (自即日起生效)."
-      },
-      "evidenceQuotes": [
-        "取消广州能源检测研究院液化石油气指定质检机构资格",
-        "上述事项自即日起生效",
-        "附件：大连商品交易所工业品期货指定质检机构名录"
-      ],
-      "exchange": "DCE",
-      "id": "dce-85861642220507454995:notice",
-      "limitations": "The notice gives no reason for the revocation. It does not state transitional arrangements for inspections already in progress or name replacement agencies. This summary does not reproduce the attached directory of designated inspection agencies.",
-      "metrics": [],
-      "noticeId": "dce-85861642220507454995",
-      "noticeUrl": "/notices/dce-85861642220507454995/",
-      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625270.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "DCE revoked the designated LPG quality inspection agency status of 广州能源检测研究院, effective immediately.",
-        "time": "Effective immediately",
-        "timeLabel": "Effective",
-        "title": "DCE revokes an LPG designated inspection agency"
-      },
-      "scope": "DCE LPG futures delivery quality inspection; specifically the designated inspection agency status of 广州能源检测研究院.",
-      "summary": "DCE announced that it has revoked the status of 广州能源检测研究院 as a designated quality inspection agency for liquefied petroleum gas (LPG). The change takes effect immediately. The notice attaches a link to DCE's directory of designated inspection agencies for industrial futures.",
-      "title": "DCE revokes 广州能源检测研究院 as designated LPG inspection agency, effective immediately",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Comment deadline: before 18 December 2026. No effective date is stated."
-      },
-      "evidenceQuotes": [
-        "等5项业务办法",
-        "对期货公司会员从事期货做市交易和衍生品对冲交易业务涉及的交易、结算、风控等相关内容进行调整",
-        "于2026年12月18日之前反馈至我所"
-      ],
-      "exchange": "DCE",
-      "id": "dce-ade7328d28f710de6d82:notice",
-      "limitations": "The notice text does not set out the specific proposed amendments or any effective date. This summary describes a proposal only and does not reflect current rules.",
-      "metrics": [],
-      "noticeId": "dce-ade7328d28f710de6d82",
-      "noticeUrl": "/notices/dce-ade7328d28f710de6d82/",
-      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625298.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "DCE proposes amending 5 rules covering trading, clearing and risk control for futures company members doing market making and derivatives hedging.",
-        "time": "Comments due before 18 December 2026",
-        "timeLabel": "Comments",
-        "title": "Draft rule changes for futures firms' market making and hedging"
-      },
-      "scope": "Futures company members of DCE engaged in futures market-making and derivatives hedging business. The draft covers 5 DCE business rules.",
-      "summary": "DCE is seeking public comment on proposed amendments to 5 business rules. They are its Trading, Options Trading, Clearing, Risk Management and Member Management rules. The changes would adjust trading, clearing and risk-control provisions for futures company members engaged in futures market-making and derivatives hedging business. This is a proposal only. Written or email comments are due before 18 December 2026, and that deadline is not an effective date.",
-      "title": "DCE consults on 5 rule changes for futures firms' market making and hedging; comments before 18 Dec 2026",
-      "topic": "consultations",
-      "topicLabel": "Consultations"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Effective immediately (自即日起) from the notice."
-      },
-      "evidenceQuotes": [
-        "变更名称为“山西晋龙诚锋牧业股份有限公司”",
-        "由山西晋龙诚锋牧业股份有限公司承继",
-        "上述事项自即日起生效"
-      ],
-      "exchange": "DCE",
-      "id": "dce-dbbff088eec760f62ef6:notice",
-      "limitations": "The notice refers to 2 attachments: the list of egg designated delivery warehouses and truck-board delivery venues, and the egg futures delivery fee rules. This summary does not reproduce them. It does not establish any changes to delivery capacity, fees or locations.",
-      "metrics": [],
-      "noticeId": "dce-dbbff088eec760f62ef6",
-      "noticeUrl": "/notices/dce-dbbff088eec760f62ef6/",
-      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625251.html",
-      "productKeys": [
-        "DCE:JD"
-      ],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "山西晋龙诚锋牧业 has a new company name, and the renamed company inherits its DCE egg factory warehouse and truck-board delivery venue rights and obligations.",
-        "time": "Effective immediately",
-        "timeLabel": "Effective",
-        "title": "Egg delivery warehouse renamed, successor takes over role"
-      },
-      "scope": "DCE egg futures delivery: the designated factory warehouse and truck-board delivery venue formerly operated by 山西晋龙诚锋牧业技术服务有限公司.",
-      "summary": "DCE announced that 山西晋龙诚锋牧业技术服务有限公司 has changed its name to 山西晋龙诚锋牧业股份有限公司. The renamed company inherits the former company's rights and obligations as a DCE egg designated factory warehouse and as a truck-board delivery venue with factory warehouse qualification. The change takes effect immediately.",
-      "title": "DCE egg delivery: 山西晋龙诚锋牧业股份有限公司 takes over renamed factory warehouse role, effective immediately",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Effective immediately (自即日起生效)."
-      },
-      "evidenceQuotes": [
-        "取消浙江凯德嘉瑞国际贸易有限公司原木指定厂库资格",
-        "上述事项自即日起生效"
-      ],
-      "exchange": "DCE",
-      "id": "dce-fda6354f5197ba21ab32:notice",
-      "limitations": "The notice gives no reason for the revocation. The attachments, which list the log designated delivery warehouses and vehicle-board delivery sites and set out log delivery fees, are referenced by link only and are not reproduced here. This summary does not state the updated list of delivery facilities.",
-      "metrics": [],
-      "noticeId": "dce-fda6354f5197ba21ab32",
-      "noticeUrl": "/notices/dce-fda6354f5197ba21ab32/",
-      "officialUrl": "http://www.dce.com.cn/dce/content/2026/ywggytz/19625255.html",
-      "productKeys": [
-        "DCE:LG"
-      ],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "DCE revoked the log designated factory warehouse qualification of 浙江凯德嘉瑞国际贸易有限公司, effective immediately.",
-        "time": "Effective immediately",
-        "timeLabel": "Effective",
-        "title": "Log designated factory warehouse 浙江凯德嘉瑞国际贸易有限公司 removed"
-      },
-      "scope": "Log futures delivery at DCE, specifically the designated factory warehouse 浙江凯德嘉瑞国际贸易有限公司.",
-      "summary": "DCE announced that it has revoked the log (原木) designated factory warehouse (指定厂库) qualification of 浙江凯德嘉瑞国际贸易有限公司. The change takes effect immediately. The decision was made under the DCE designated delivery warehouse management measures and the related qualification and supervision rules.",
-      "title": "DCE revokes 浙江凯德嘉瑞国际贸易有限公司 log designated factory warehouse status, effective immediately",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Comment deadline: before 18 December 2026. No effective date is stated."
-      },
-      "evidenceQuotes": [
-        "拟就期货公司从事期货做市交易和衍生品对冲交易业务修订",
-        "于2026年12月18日之前反馈至上海国际能源交易中心",
-        "《上海国际能源交易中心风险控制管理细则》（征求意见稿）"
-      ],
-      "exchange": "INE",
-      "id": "ine-85034b582b621240e98c:notice",
-      "limitations": "The notice body does not describe the substance of the proposed amendments. Details are in the attachments (revision explanation, comparison table and draft rules), which this summary does not reproduce. The drafts are not current rules.",
-      "metrics": [],
-      "noticeId": "ine-85034b582b621240e98c",
-      "noticeUrl": "/notices/ine-85034b582b621240e98c/",
-      "officialUrl": "https://www.ine.cn/publicnotice/notice/202612/t20261211_834421.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "INE proposes amending its Trading, Settlement and Risk Control rules for futures companies' market-making and derivatives hedging business. These are drafts open for public comment.",
-        "time": "Comments before 18 December 2026",
-        "timeLabel": "Comments",
-        "title": "Draft rules for futures firms' market making and hedging"
-      },
-      "scope": "Futures companies conducting futures market-making and derivatives hedging business at INE, and the public invited to comment on the draft rules.",
-      "summary": "INE published draft amendments to its Trading Rules, Settlement Rules and Risk Control Management Rules for futures companies conducting futures market-making and derivatives hedging business, and is seeking public comment. Written or email comments are due before 18 December 2026. These are proposals only; the notice does not state an effective date. The drafts and an explanation are provided as attachments.",
-      "title": "INE consults on rules for futures firms' market making, derivatives hedging; comments before 18 Dec 2026",
-      "topic": "consultations",
-      "topicLabel": "Consultations"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Standard warrant generation starts from 20 March 2027. Warehouse preparation work applies from the notice date, 11 December 2026."
-      },
-      "evidenceQuotes": [
-        "成为瓦楞原纸期货首批交割仓库",
-        "自2027年3月20日起，启动瓦楞原纸期货标准仓单生成业务",
-        "应按核定库容开展瓦楞原纸期货交割仓库业务准备工作"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-0624eeaccc075b26189a:notice",
-      "limitations": "Storage capacities, warehouse locations and delivery fees are in the attachments and are not reproduced here. The notice gives no contract codes or listing date. It says SHFE may adjust capacity and expand the warehouse network later.",
-      "metrics": [],
-      "noticeId": "shfe-0624eeaccc075b26189a",
-      "noticeUrl": "/notices/shfe-0624eeaccc075b26189a/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834423.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE approved 3 delivery warehouses and 3 group delivery centres for corrugated paper futures. Standard warrant generation starts 20 March 2027.",
-        "time": "Standard warrant generation starts from 20 March 2027",
-        "timeLabel": "Effective",
-        "title": "First corrugated paper futures delivery warehouses approved"
-      },
-      "scope": "SHFE corrugated paper (瓦楞原纸) futures and the named delivery warehouses, group delivery centres and group delivery warehouses.",
-      "summary": "SHFE approved the first delivery warehouses for corrugated paper (瓦楞原纸) futures: 厦门建发仓储有限公司, 青岛中外运供应链管理有限公司 and 浙江尖峰供应链有限公司. It also approved three groups as first group delivery centres and group delivery warehouses: 中储发展股份有限公司, 中远海运物流供应链有限公司 and 山东省港口集团有限公司, each with named affiliated companies. Standard warrant generation for the product starts from 20 March 2027. From the notice date, warehouses must prepare their delivery operations according to their approved storage capacity.",
-      "title": "SHFE approves first corrugated paper futures delivery warehouses; warrant generation from 20 Mar 2027",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Preparation starts from the notice date (11 December 2026). Factory-warehouse standard warrant generation is accepted from 20 March 2027."
-      },
-      "evidenceQuotes": [
-        "成为瓦楞原纸期货首批交割厂库",
-        "成为瓦楞原纸期货首批集团交割中心、集团交割厂库",
-        "自2027年3月20日起，各交割厂库接受瓦楞原纸期货厂库标准仓单生成业务"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-190f7b1c80182a71f2ee:notice",
-      "limitations": "Approved capacities, warehouse details and fee standards are in the 2 attachments and are not reproduced here. The exchange says it may adjust delivery capacity later. No contract months or listing date are stated.",
-      "metrics": [],
-      "noticeId": "shfe-190f7b1c80182a71f2ee",
-      "noticeUrl": "/notices/shfe-190f7b1c80182a71f2ee/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834424.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE approved 8 factory warehouses and 2 物产中大 group entities for corrugated paper futures delivery. Standard warrant generation starts on 20 March 2027.",
-        "time": "Warrant generation from 20 March 2027",
-        "timeLabel": "Effective",
-        "title": "First corrugated paper futures delivery warehouses approved"
-      },
-      "scope": "Corrugated paper futures delivery factory warehouses: 玖龙环球（中国）投资集团有限公司, 山鹰国际控股股份公司, 山东华迈纸业有限公司, 联盛纸业（龙海）有限公司, 南宁太阳纸业有限公司, 五洲特种纸业（汉川）有限公司, 厦门建发浆纸集团有限公司 and 厦门国贸纸业有限公司. Group delivery centre and group delivery factory warehouses: 物产中大集团股份有限公司 and 物产中大化工集团有限公司.",
-      "summary": "SHFE approved 8 companies, including 玖龙环球（中国）投资集团有限公司 and 山鹰国际控股股份公司, as the first delivery factory warehouses for corrugated paper (瓦楞原纸) futures. It also approved 物产中大集团股份有限公司 and 物产中大化工集团有限公司 as the first group delivery centre and group delivery factory warehouses. From the notice date, warehouses must prepare for this business according to their approved capacity. From 20 March 2027 they will accept generation of factory-warehouse standard warrants.",
-      "title": "SHFE approves first corrugated paper futures delivery factory warehouses; warrants from 20 Mar 2027",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "See the official notice for timing."
-      },
-      "evidenceQuotes": [
-        "为规范瓦楞原纸期货实物交割的检验行为",
-        "联合制定了《上海期货交易所瓦楞原纸（期货）检验细则》（见附件）",
-        "并已在上海期货交易所备案，现予以公布"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-26415e6d2bdf1d0e9b1e:notice",
-      "limitations": "The inspection rules are in the attachment and are not summarized here. The notice states no effective date and names no contract codes.",
-      "metrics": [],
-      "noticeId": "shfe-26415e6d2bdf1d0e9b1e",
-      "noticeUrl": "/notices/shfe-26415e6d2bdf1d0e9b1e/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834437.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE published inspection rules for corrugating medium paper futures delivery, jointly drafted by 5 inspection institutions and filed with the exchange.",
-        "title": "Corrugating medium paper futures delivery inspection rules published"
-      },
-      "scope": "Inspection activities in the physical delivery of SHFE corrugating medium paper (瓦楞原纸) futures, including the 5 named inspection institutions that drafted the rules.",
-      "summary": "SHFE published the Shanghai Futures Exchange Corrugating Medium Paper (Futures) Inspection Rules, which govern inspection in physical delivery of corrugating medium paper futures. The rules were jointly drafted by 中轻纸品检验认证有限公司, 上海海关工业品与原材料检测技术中心, 青岛海关技术中心, 中国检验认证集团山东有限公司 and 上海中储材料检验有限公司, and have been filed with SHFE. The rules are in the attachment.",
-      "title": "SHFE publishes inspection rules for corrugating medium paper futures delivery, 11 Dec 2026",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Comment deadline: before 18 December 2026. No effective date is stated."
-      },
-      "evidenceQuotes": [
-        "拟就期货公司从事期货做市交易和衍生品对冲交易业务修订",
-        "于2026年12月18日之前反馈至上海期货交易所",
-        "《上海期货交易所风险控制管理办法》（征求意见稿）"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-33530c2d3268b28a51f7:notice",
-      "limitations": "The specific amendments appear only in the attachments: explanatory notes, a comparison table and three draft rules. This summary does not describe their content. The drafts are not in force, and the notice states no adoption or effective date.",
-      "metrics": [],
-      "noticeId": "shfe-33530c2d3268b28a51f7",
-      "noticeUrl": "/notices/shfe-33530c2d3268b28a51f7/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834440.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE proposes amending its trading, clearing and risk control rules for futures companies' market-making and derivatives hedging business. These are drafts open for comment.",
-        "time": "Comments before 18 December 2026",
-        "timeLabel": "Comments",
-        "title": "Draft rule changes for futures firms' market making and hedging"
-      },
-      "scope": "Draft amendments to three SHFE rules: the Trading Management Measures, Clearing Management Measures and Risk Control Management Measures. They concern futures companies engaged in futures market-making and derivatives hedging business.",
-      "summary": "SHFE published for public comment draft amendments to its Trading Management Measures, Clearing Management Measures and Risk Control Management Measures relating to futures companies conducting futures market-making and derivatives hedging business. These are proposals only, not adopted rules. Written or email comments are due before 18 December 2026; that is a comment deadline, not an effective date.",
-      "title": "SHFE draft rule changes for futures firms' market making and hedging: comments before 18 Dec 2026",
-      "topic": "consultations",
-      "topicLabel": "Consultations"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "See the official notice for timing."
-      },
-      "evidenceQuotes": [
-        "交割数量≤600吨，可以是同一定量。",
-        "交割数量>2400吨，至少是四个定量，每一定量交割数量不得高于其总交割数量的30%。",
-        "同一仓库标准仓单货主从交易所买入再卖出交割的商品除外"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-4a243f534cc4768b68a3:notice",
-      "limitations": "The notice states no effective date and does not name specific contracts. It does not describe any previous grammage requirements, so no change from earlier rules is established.",
-      "metrics": [],
-      "noticeId": "shfe-4a243f534cc4768b68a3",
-      "noticeUrl": "/notices/shfe-4a243f534cc4768b68a3/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834436.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "Deliveries above 600 tonnes must include at least 2 to 4 grammages, with caps of 60%, 40% or 30% per grammage depending on the quantity band.",
-        "title": "Corrugating medium delivery goods must mix grammages"
-      },
-      "scope": "SHFE corrugating medium (瓦楞原纸) futures: warehouse standard warrant holders making sell-side delivery, and factory-warehouse standard warrant holders applying to take delivery.",
-      "summary": "SHFE notice 上期发〔2026〕430号 of 11 December 2026 sets grammage (定量) distribution rules for corrugating medium (瓦楞原纸) futures delivery. The rules apply to warehouse standard warrant holders making sell-side delivery and to factory-warehouse standard warrant holders applying to take delivery. Up to 600 tonnes may all be one grammage. Above 600 to 1,200 tonnes needs at least 2 grammages, each no more than 60% of the total; above 1,200 to 2,400 tonnes needs at least 3, each no more than 40%; above 2,400 tonnes needs at least 4, each no more than 30%. Goods that the same warehouse warrant holder bought through the exchange and then sells for delivery are exempt.",
-      "title": "SHFE corrugating medium futures: grammage mix rules for delivery goods by quantity band (11 Dec 2026)",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "See the official notice for timing."
-      },
-      "evidenceQuotes": [
-        "对瓦楞原纸期货可交割商品公告如下",
-        "执行标准：合约规定要求",
-        "附件:上海期货交易所瓦楞原纸期货首批可交割商品汇总"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-8ad5c3286d1b90b93e09:notice",
-      "limitations": "The approved producers, brands and specifications appear only in the attached summary table, which is not reproduced here. The notice text does not state an effective date or the contracts to which the list first applies.",
-      "metrics": [],
-      "noticeId": "shfe-8ad5c3286d1b90b93e09",
-      "noticeUrl": "/notices/shfe-8ad5c3286d1b90b93e09/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834430.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE approved the first batch of deliverable goods for corrugating medium paper futures. The standard is the contract requirements, and the approved list is in an attachment.",
-        "title": "First deliverable goods approved for corrugating medium paper futures"
-      },
-      "scope": "SHFE corrugating medium paper (瓦楞原纸) futures and their first batch of deliverable goods.",
-      "summary": "SHFE announced on 11 December 2026 its approval of the first batch of deliverable goods for corrugating medium paper (瓦楞原纸) futures, under the contract, its Delivery Management Measures and the product's business rules. The applicable standard is the contract's requirements. The list of approved goods is in an attachment. SHFE said it will monitor the market and adjust the deliverable goods with a separate announcement when appropriate.",
-      "title": "SHFE approves first batch of deliverable goods for corrugating medium paper (瓦楞原纸) futures",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "From the date of the announcement, which is dated 11 December 2026."
-      },
-      "evidenceQuotes": [
-        "成为瓦楞原纸期货指定检验机构",
-        "自公告之日起，各指定检验机构应按瓦楞原纸期货检验业务有关规定开展检验业务",
-        "附件：瓦楞原纸期货指定检验机构业务联系表"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-9587fd00433eae440582:notice",
-      "limitations": "Agency contact details appear only in the attached contact form (瓦楞原纸期货指定检验机构业务联系表), which this summary does not reproduce. The notice does not set out the inspection rules or name any delivery facilities.",
-      "metrics": [],
-      "noticeId": "shfe-9587fd00433eae440582",
-      "noticeUrl": "/notices/shfe-9587fd00433eae440582/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834435.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE approved 5 agencies as the first designated inspection agencies for corrugating medium paper futures. They must conduct inspections under the relevant inspection rules.",
-        "time": "From the announcement date, 11 December 2026",
-        "timeLabel": "Effective",
-        "title": "First 5 inspection agencies for corrugating medium paper futures"
-      },
-      "scope": "The 5 named designated inspection agencies for SHFE corrugating medium paper futures.",
-      "summary": "In announcement 〔2026〕293号, dated 11 December 2026, SHFE approved 5 agencies as the first designated inspection agencies for corrugating medium paper (瓦楞原纸) futures: 中轻纸品检验认证有限公司, 上海海关工业品与原材料检测技术中心, 青岛海关技术中心, 中国检验认证集团山东有限公司 and 上海中储材料检验有限公司. From the announcement date, these agencies must carry out inspections under the corrugating medium paper futures inspection rules and strengthen their management of this work.",
-      "title": "SHFE approves first 5 designated inspection agencies for corrugating medium paper futures from 11 Dec 2026",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Delivery fee waiver applies from the listing date until 31 December 2026. The notice does not state the listing date."
-      },
-      "evidenceQuotes": [
-        "交割手续费为人民币1元/吨",
-        "自上市之日起至2026年12月31日止，暂免收取交割手续费等",
-        "交割厂库仓储租金为0.9元/吨·天, 出库费用为20元/吨"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-971fb99d1d94348bbe50:notice",
-      "limitations": "The notice does not give the listing date. Deliverable brands and producers, delivery warehouses, premiums/discounts and designated inspection agencies will be announced separately and are not covered here. Invoicing follows other cited SHFE rules, which are not reproduced.",
-      "metrics": [],
-      "noticeId": "shfe-971fb99d1d94348bbe50",
-      "noticeUrl": "/notices/shfe-971fb99d1d94348bbe50/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834422.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "reading": {
-        "brief": "Delivery fee is 1 yuan/ton, waived until 31 December 2026 except for high-frequency traders. Warehouse storage is 1 yuan/ton·day and factory warehouse storage is 0.9 yuan/ton·day.",
-        "time": "Fee waiver from listing date to 31 Dec 2026; listing date not stated",
-        "timeLabel": "Timing",
-        "title": "Corrugated paper futures delivery fees and storage charges set"
-      },
-      "scope": "SHFE corrugated paper (瓦楞原纸) futures delivery and related businesses, including EFP and standard warrant transfers charged at delivery rates. Exchange-identified high-frequency traders are excluded from the waiver.",
-      "summary": "SHFE set delivery fees and charges for corrugated paper (瓦楞原纸) futures. The delivery fee is RMB 1 yuan/ton, but it is temporarily waived from the listing date until 31 December 2026, except for exchange-identified high-frequency traders. The waiver also covers EFP and standard warrant transfers charged at delivery rates. Warehouse storage is 1 yuan/ton·day with 20 yuan/ton in/out fees; factory warehouse storage is 0.9 yuan/ton·day with a 20 yuan/ton outbound fee.",
-      "title": "SHFE corrugated paper futures delivery: fee 1 yuan/t, waived to 31 Dec 2026 except HFT",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "See the official notice for timing."
-      },
-      "evidenceQuotes": [
-        "现公布瓦楞原纸期货、期权品种做市商名单如下",
-        "一、瓦楞原纸期货做市商",
-        "二、瓦楞原纸期权做市商"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-c8c087f31b8d06fc0bfa:notice",
-      "limitations": "The notice does not state a start date for market-making, the market-making obligations or the contract months covered. This summary names only the 4 firms on both lists; the official notice gives the full list of firms.",
-      "metrics": [],
-      "noticeId": "shfe-c8c087f31b8d06fc0bfa",
-      "noticeUrl": "/notices/shfe-c8c087f31b8d06fc0bfa/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261211_834438.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-11",
-      "qualification": null,
-      "scope": "The market makers named for SHFE corrugated base paper (瓦楞原纸) futures (12 firms) and options (10 firms).",
-      "summary": "SHFE announced, in notice 〔2026〕295号 dated 11 December 2026, its list of market makers for corrugated base paper (瓦楞原纸) futures and options. The exchange said it selected them after strict review under its market-maker management rules. It named 12 futures market makers and 10 options market makers, listed by stroke order of company name. Four firms appear on both lists: 中信建投证券股份有限公司, 方顿物产（重庆）有限公司, 国泰君安风险管理有限公司 and 浙江浙期实业有限公司.",
-      "title": "SHFE names 12 futures and 10 options market makers for corrugated base paper (瓦楞原纸)",
-      "topic": "market-makers",
-      "topicLabel": "Market makers"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Effective from the listing date of red jujube futures contract 2712: 15 December 2026."
-      },
-      "evidenceQuotes": [
-        "本次修订部分适用于红枣期货2712及后续合约",
-        "自红枣期货2712合约挂牌之日（2026年12月15日）起实施",
-        "已经郑州商品交易所第九届理事会第八次会议审议通过"
-      ],
-      "exchange": "CZCE",
-      "id": "czce-5d6ae407ec990c7b8787:notice",
-      "limitations": "The notice body does not describe what was amended. The specific revisions appear only in the attachments (a comparison table of amended clauses and a clean revised text), which this summary does not reproduce.",
-      "metrics": [],
-      "noticeId": "czce-5d6ae407ec990c7b8787",
-      "noticeUrl": "/notices/czce-5d6ae407ec990c7b8787/",
-      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/e335a1df9ca54988969a85268e80fffe.htm",
-      "productKeys": [
-        "CZCE:CJ"
-      ],
-      "publishedDate": "2026-12-10",
-      "qualification": null,
-      "reading": {
-        "brief": "CZCE published amended dried red jujube futures rules. The revised provisions apply to contract 2712 and later contracts, and the specific changes are set out in the attachments.",
-        "time": "From 2712 contract listing date, 15 December 2026",
-        "timeLabel": "Effective",
-        "title": "Dried red jujube futures rules amended"
-      },
-      "scope": "Red jujube futures contract 2712 and later contracts on CZCE.",
-      "summary": "CZCE published amendments to its Dried Red Jujube Futures Business Rules (〔2026〕191号). The 9th Board of Directors approved them at its 8th meeting, and they have been reported to the CSRC. The revised provisions apply to red jujube futures contract 2712 and later contracts, starting from the 2712 contract's listing date of 15 December 2026. The amended text is provided in attachments.",
-      "title": "CZCE amends dried red jujube futures rules for 2712 and later contracts from 15 Dec 2026",
-      "topic": "rules-amendments",
-      "topicLabel": "Rules amendments"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "See the official notice for timing."
-      },
-      "evidenceQuotes": [
-        "非期货公司会员或者客户单日开仓量不得超过600手",
-        "套期保值交易、做市交易的单日开仓数量不受上述标准限制",
-        "具有实际控制关系的账户按照一个账户管理"
-      ],
-      "exchange": "GFEX",
-      "id": "gfex-9c0400f82365b2607a22:notice",
-      "limitations": "The notice does not state an effective date or previous values. The caps limit daily opening volume, not positions. The attached fee schedule table is not reproduced here.",
-      "metrics": [],
-      "noticeId": "gfex-9c0400f82365b2607a22",
-      "noticeUrl": "/notices/gfex-9c0400f82365b2607a22/",
-      "officialUrl": "http://www.gfex.com.cn/gfex/tzts/202612/1eda07364d79425ab1a7ad0589bc75b0.shtml",
-      "productKeys": [
-        "GFEX:LC",
-        "GFEX:PS"
-      ],
-      "publishedDate": "2026-12-10",
-      "qualification": null,
-      "reading": {
-        "brief": "PS2712 gets a 600-lot daily opening cap and LC2712 an 800-lot cap, plus set fees and minimum order sizes. Hedging and market-making trades are exempt from the caps.",
-        "title": "Fees, order sizes and opening caps for PS2712, LC2712"
-      },
-      "scope": "GFEX polysilicon futures PS2712 and lithium carbonate futures LC2712. The daily opening caps apply to non-futures-company members and clients per single contract, and accounts under actual control count as one account.",
-      "summary": "GFEX announced trading parameters for polysilicon PS2712 and lithium carbonate LC2712. PS2712: fee 万分之一 of turnover, intraday close-today fee 万分之二点五, minimum opening order 5 lots, minimum closing order 1 lot, and a daily opening cap of 600 lots per non-futures-company member or client. LC2712: fee and close-today fee both 万分之零点八, minimum opening order 2 lots, minimum closing order 1 lot, and a daily opening cap of 800 lots. Hedging and market-making trades are exempt from the caps, and accounts under actual control are managed as one account.",
-      "title": "GFEX sets fees, minimum order sizes and daily opening caps for PS2712 and LC2712 contracts",
-      "topic": "fees-order-size",
-      "topicLabel": "Fees and order size"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Registration deadline: 12 December 2026. Training planned for 16-17 December 2026 (Wednesday-Thursday)."
-      },
-      "evidenceQuotes": [
-        "我所拟于2026年12月16-17日在上海举办DCE钢铁原燃料期货板块分析师暨产业专员培训",
-        "每家单位报名2人以内",
-        "截止时间：2026年12月12日"
-      ],
-      "exchange": "DCE",
-      "id": "dce-3536be3032a8a5e88eae:notice",
-      "limitations": "This is a training event notice, not a rule, margin or trading-limit change. The time and venue are stated as planned. The detailed agenda is in an attachment that this summary does not reproduce.",
-      "metrics": [],
-      "noticeId": "dce-3536be3032a8a5e88eae",
-      "noticeUrl": "/notices/dce-3536be3032a8a5e88eae/",
-      "officialUrl": "http://www.dce.com.cn/dce/content/2026/hdggytz/19625198.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-09",
-      "qualification": null,
-      "reading": {
-        "brief": "DCE plans free training for futures firms' ferrous sector analysts, with up to 2 per firm. Later firms are limited to 1 if registrations exceed 150.",
-        "time": "Registration by 12 Dec 2026; training planned 16-17 Dec 2026",
-        "timeLabel": "Due",
-        "title": "Ferrous raw materials analyst training in Shanghai"
-      },
-      "scope": "Ferrous raw materials and fuels sector analysts or industry specialists at futures companies who are DCE members.",
-      "summary": "DCE announced a planned training on 16-17 December 2026 in Shanghai for futures companies' ferrous raw materials and fuels (钢铁原燃料) sector analysts and industry specialists. Each firm may register up to 2 people. If registrations exceed 150, later registering firms will be limited to 1 attendee. Registration is online by WeChat QR code, with a deadline of 12 December 2026. The training is free, DCE provides working lunches, and attendees pay their own travel and accommodation.",
-      "title": "DCE ferrous raw materials analyst training in Shanghai 16-17 Dec 2026; registration due 12 Dec",
-      "topic": "hedging",
-      "topicLabel": "Hedging"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Effective from the date of publication of the notice (dated 8 December 2026)."
-      },
-      "evidenceQuotes": [
-        "根据企业申请，经研究决定",
-        "取消浙江华孚色纺有限公司指定棉纱交割厂库资格",
-        "上述事项自本公告发布之日起实施"
-      ],
-      "exchange": "CZCE",
-      "id": "czce-0a88ddc805dd55b4d78c:notice",
-      "limitations": "The notice does not say how existing warehouse receipts or pending deliveries at this factory warehouse are handled, and does not list other cotton yarn delivery facilities. It does not state the reason for the company's application.",
-      "metrics": [],
-      "noticeId": "czce-0a88ddc805dd55b4d78c",
-      "noticeUrl": "/notices/czce-0a88ddc805dd55b4d78c/",
-      "officialUrl": "http://www.czce.com.cn/cn/gyjys/jysdt/ggytz/webinfo/2026/12/b1f1cede302e4c329c246cf0eb2f0e6b.htm",
-      "productKeys": [
-        "CZCE:CY"
-      ],
-      "publishedDate": "2026-12-08",
-      "qualification": null,
-      "reading": {
-        "brief": "CZCE cancelled the designated cotton yarn delivery factory warehouse qualification of 浙江华孚色纺有限公司 at the company's own request.",
-        "time": "From publication of the notice dated 8 December 2026",
-        "timeLabel": "Effective",
-        "title": "Cotton yarn delivery factory warehouse status cancelled"
-      },
-      "scope": "浙江华孚色纺有限公司 in its role as a designated CZCE cotton yarn delivery factory warehouse.",
-      "summary": "CZCE announced on 8 December 2026 that it has cancelled the designated cotton yarn delivery factory warehouse qualification of 浙江华孚色纺有限公司. The decision was made following the company's own application. The cancellation takes effect from the date of the notice's publication.",
-      "title": "CZCE cancels cotton yarn delivery factory warehouse status of 浙江华孚色纺有限公司 from 8 Dec 2026",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "Effective immediately from the notice date, 8 December 2026."
-      },
-      "evidenceQuotes": [
-        "新增银河德睿资本管理有限公司工业硅期货交割厂库3个存放地点",
-        "标准仓单最大量分别为3750吨、3750吨、3000吨",
-        "上述事项自即日起生效"
-      ],
-      "exchange": "GFEX",
-      "id": "gfex-5f8126fed9d3cb7c68f7:notice",
-      "limitations": "This summary does not give full site addresses or the other storage sites of these factory warehouses that the notice leaves unchanged. It does not state reasons for the changes or confirm current delivery arrangements after this notice.",
-      "metrics": [],
-      "noticeId": "gfex-5f8126fed9d3cb7c68f7",
-      "noticeUrl": "/notices/gfex-5f8126fed9d3cb7c68f7/",
-      "officialUrl": "http://www.gfex.com.cn/gfex/tzts/202612/24f8f6bc75e0482788a0933df77863f6.shtml",
-      "productKeys": [
-        "GFEX:SI"
-      ],
-      "publishedDate": "2026-12-08",
-      "qualification": null,
-      "reading": {
-        "brief": "GFEX removed 2 Kunming storage sites and added 5 sites in Tianjin and Changzhou for 2 industrial silicon delivery factory warehouses, with set maximum standard warrant volumes.",
-        "time": "Effective immediately from 8 December 2026",
-        "timeLabel": "Effective",
-        "title": "Industrial silicon delivery factory warehouse sites changed"
-      },
-      "scope": "GFEX industrial silicon futures designated delivery factory warehouses operated by 银河德睿资本管理有限公司 and 物产中大资本管理（浙江）有限公司, and their listed storage sites.",
-      "summary": "GFEX adjusted the storage sites of designated delivery factory warehouses (厂库) for industrial silicon futures, effective immediately from 8 December 2026. It removed the Kunming, Yunnan sites of 银河德睿资本管理有限公司 (at 中国外运华中有限公司) and 物产中大资本管理（浙江）有限公司 (at 云南云铝物流投资有限公司). 银河德睿 adds 3 Tianjin sites with maximum standard warrant volumes of 3750, 3750 and 3000 tonnes respectively. 物产中大 adds 1 site in Changzhou, Jiangsu and 1 site in Tianjin, with a maximum of 7500 tonnes each.",
-      "title": "GFEX industrial silicon delivery warehouses: 2 Yunnan sites removed, 5 Tianjin/Jiangsu sites added, 8 Dec 2026",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "See the official notice for timing."
-      },
-      "evidenceQuotes": [
-        "处理异常交易行为13起",
-        "其中，自成交超限3起，日内开仓量超限10起",
-        "对171组382个客户进行实际控制关系认定"
-      ],
-      "exchange": "INE",
-      "id": "ine-0e13b0980a7858ef2743:notice",
-      "limitations": "The notice does not name the clients, products or contracts involved. It does not state which measures were imposed in each case. The opening-volume cases concern intraday opening volume, not position limits.",
-      "metrics": [],
-      "noticeId": "ine-0e13b0980a7858ef2743",
-      "noticeUrl": "/notices/ine-0e13b0980a7858ef2743/",
-      "officialUrl": "https://www.ine.cn/publicnotice/notice/202612/t20261208_834372.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-08",
-      "qualification": null,
-      "reading": {
-        "brief": "INE handled 13 abnormal trading cases in November 2026, 3 for self-trading and 10 for intraday opening volume. It identified 171 actual-control groups covering 382 clients.",
-        "title": "November abnormal trading and actual-control account figures"
-      },
-      "scope": "INE market participants. The figures cover INE's self-regulatory actions in November 2026.",
-      "summary": "INE published its self-regulatory information for November 2026. Under its abnormal trading rules it handled 13 cases: 3 of excessive self-trading and 10 of excessive intraday opening volume. Under its actual-control account rules it identified actual control relationships for 171 groups covering 382 clients. INE reminded traders to watch compliance risks and to report actual-control accounts.",
-      "title": "INE November 2026 self-regulatory report: 13 abnormal trading cases, 171 account groups identified",
-      "topic": "compliance",
-      "topicLabel": "Compliance"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "See the official notice for timing."
-      },
-      "evidenceQuotes": [
-        "处理异常交易行为58起",
-        "自成交超限26起，频繁报撤单超限5起，日内开仓量超限27起",
-        "对343组739个客户进行实际控制关系认定"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-0d45e7faa104e779058c:notice",
-      "limitations": "The notice gives aggregate counts only. It does not name the clients, accounts or products involved. It does not specify the measures imposed in individual cases or announce any new rules.",
-      "metrics": [],
-      "noticeId": "shfe-0d45e7faa104e779058c",
-      "noticeUrl": "/notices/shfe-0d45e7faa104e779058c/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261208_834370.html",
-      "productKeys": [],
-      "publishedDate": "2026-12-08",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE handled 58 abnormal trading cases in November 2026. It also identified actual-control relationships for 343 account groups covering 739 clients.",
-        "title": "November abnormal trading and actual-control account statistics"
-      },
-      "scope": "Self-regulatory actions taken by SHFE in November 2026 on abnormal trading and actual-control account identification and inquiries.",
-      "summary": "SHFE published its self-regulatory statistics for November 2026. Under its abnormal trading rules it handled 58 cases: 26 for excessive self-trading, 5 for excessive frequent order submission and cancellation, and 27 for excessive intraday opening volume. Under its actual-control account rules it identified actual-control relationships for 343 groups covering 739 clients and made actual-control inquiries to 1 group of 4 clients. SHFE reminded traders to watch compliance risk and to report actual-control accounts.",
-      "title": "SHFE November 2026 self-regulation: 58 abnormal trading cases, 343 actual-control account groups identified",
-      "topic": "compliance",
-      "topicLabel": "Compliance"
-    },
-    {
-      "effective": {
-        "date": null,
-        "kind": "unspecified",
-        "text": "From the date of the announcement, 8 December 2026."
-      },
-      "evidenceQuotes": [
-        "取消广东广物物流有限公司位于广州市白云区石井镇龙湖乡唐阁村西街4号仓库螺纹钢和热轧卷板期货交割仓库的资格",
-        "自公告之日起，广东广物物流有限公司不再开展我所交割仓库的各项业务"
-      ],
-      "exchange": "SHFE",
-      "id": "shfe-712bf053a76c1df4ff71:notice",
-      "limitations": "The notice does not state a reason for the revocation. It also does not say how existing warrants, inventory or pending deliveries at the warehouse will be handled.",
-      "metrics": [],
-      "noticeId": "shfe-712bf053a76c1df4ff71",
-      "noticeUrl": "/notices/shfe-712bf053a76c1df4ff71/",
-      "officialUrl": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261208_834369.html",
-      "productKeys": [
-        "SHFE:HC"
-      ],
-      "publishedDate": "2026-12-08",
-      "qualification": null,
-      "reading": {
-        "brief": "SHFE revoked the rebar and hot-rolled coil delivery warehouse status of 广东广物物流有限公司's Guangzhou warehouse. The company ends all SHFE delivery warehouse business.",
-        "time": "From the announcement date, 8 December 2026",
-        "timeLabel": "Effective",
-        "title": "Rebar and hot-rolled coil delivery warehouse delisted"
-      },
-      "scope": "广东广物物流有限公司 and its warehouse in Shijing Town, Baiyun District, Guangzhou, for SHFE rebar and hot-rolled coil futures delivery.",
-      "summary": "SHFE announced on 8 December 2026 that it has revoked the rebar and hot-rolled coil futures delivery warehouse qualification of 广东广物物流有限公司 for its warehouse at No. 4 West Street, Tangge Village, Longhu Township, Shijing Town, Baiyun District, Guangzhou. From the date of the announcement, the company no longer conducts any SHFE delivery warehouse business. The decision was made under the SHFE Delivery Warehouse Management Measures and other relevant rules.",
-      "title": "SHFE revokes rebar and hot-rolled coil delivery warehouse status of 广东广物物流有限公司, 8 Dec 2026",
-      "topic": "delivery",
-      "topicLabel": "Delivery"
     }
   ],
   "format": "cec-change-dashboard/v1",
   "latestIds": [
-    "shfe-1c45dedd6322dacbe2b7:notice",
-    "shfe-80b5b7665ef27e576161:notice",
-    "cffex-1fee4f8fd9625bf52bb5:notice"
+    "dce-df89c02ef244edd5e9f5:notice",
+    "gfex-0c618e773bfa7bf43d94:notice",
+    "czce-4406e5e51e1981fb4d2d:notice"
   ],
   "window": {
-    "from": "2026-12-08",
-    "through": "2026-12-21"
+    "from": "2026-12-15",
+    "through": "2026-12-28"
   }
 }
